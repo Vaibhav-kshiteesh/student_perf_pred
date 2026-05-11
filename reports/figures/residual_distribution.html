@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Residual Distribution</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 28px;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7f8fa;
+      color: #172033;
+    }
+    h1 {
+      margin: 0 0 18px;
+      font-size: 28px;
+      letter-spacing: 0;
+    }
+    svg {
+      width: 100%;
+      height: auto;
+      background: #ffffff;
+      border: 1px solid #d9dee8;
+      border-radius: 8px;
+    }
+    .title {
+      font-size: 18px;
+      font-weight: 700;
+      fill: #172033;
+    }
+    .axis {
+      font-size: 12px;
+      fill: #334155;
+    }
+    .axis-line {
+      stroke: #475569;
+      stroke-width: 1.2;
+    }
+    .grid-line {
+      stroke: #e2e8f0;
+      stroke-width: 1;
+    }
+  </style>
+</head>
+<body>
+  <h1>Residual Distribution</h1>
+  <svg viewBox="0 0 820 420" role="img"><text x="410.0" y="24" text-anchor="middle" class="title">Prediction Error Distribution</text><line x1="70" y1="366" x2="792" y2="366" class="axis-line"/><line x1="70" y1="36" x2="70" y2="366" class="axis-line"/><rect x="72.0" y="356.6" width="47.6" height="9.4" fill="#0891b2"><title>-20.0 to -17.2: 1</title></rect><rect x="123.6" y="366.0" width="47.6" height="0.0" fill="#0891b2"><title>-17.2 to -14.3: 0</title></rect><rect x="175.1" y="347.1" width="47.6" height="18.9" fill="#0891b2"><title>-14.3 to -11.5: 2</title></rect><rect x="226.7" y="347.1" width="47.6" height="18.9" fill="#0891b2"><title>-11.5 to -8.7: 2</title></rect><rect x="278.3" y="215.1" width="47.6" height="150.9" fill="#0891b2"><title>-8.7 to -5.8: 16</title></rect><rect x="329.9" y="111.4" width="47.6" height="254.6" fill="#0891b2"><title>-5.8 to -3.0: 27</title></rect><rect x="381.4" y="36.0" width="47.6" height="330.0" fill="#0891b2"><title>-3.0 to -0.2: 35</title></rect><rect x="433.0" y="130.3" width="47.6" height="235.7" fill="#0891b2"><title>-0.2 to 2.7: 25</title></rect><rect x="484.6" y="92.6" width="47.6" height="273.4" fill="#0891b2"><title>2.7 to 5.5: 29</title></rect><rect x="536.1" y="177.4" width="47.6" height="188.6" fill="#0891b2"><title>5.5 to 8.4: 20</title></rect><rect x="587.7" y="271.7" width="47.6" height="94.3" fill="#0891b2"><title>8.4 to 11.2: 10</title></rect><rect x="639.3" y="356.6" width="47.6" height="9.4" fill="#0891b2"><title>11.2 to 14.0: 1</title></rect><rect x="690.9" y="356.6" width="47.6" height="9.4" fill="#0891b2"><title>14.0 to 16.9: 1</title></rect><rect x="742.4" y="356.6" width="47.6" height="9.4" fill="#0891b2"><title>16.9 to 19.7: 1</title></rect><text x="410.0" y="408" text-anchor="middle" class="axis">Prediction error: actual - predicted</text></svg>
+</body>
+</html>

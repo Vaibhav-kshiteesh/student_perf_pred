@@ -1,0 +1,7 @@
+{
+  "backend": "numpy_fallback",
+  "model_name": "Ridge Linear Regression",
+  "mae": 4.521,
+  "rmse": 5.717,
+  "r2_score": 0.647
+}

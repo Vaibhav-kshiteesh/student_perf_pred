@@ -1,0 +1,851 @@
+student_id,gender,age,department,parental_education,family_income_level,internet_access,attendance_pct,study_hours_per_week,previous_score,assignments_completed_pct,internal_marks,extracurricular,part_time_job,final_score
+STU0001,Female,19,Management,Graduate,Middle,Yes,82.99,11.39,72.58,97.32,24.04,No,No,65.95
+STU0002,Female,18,Computer Science,Graduate,Middle,No,64.77,18.86,75.84,89.14,31.87,No,No,70.7
+STU0003,Female,17,Mechanical,Post Graduate,Middle,Yes,74.22,16.14,82.84,74.69,40.28,Yes,No,85.45
+STU0004,Female,18,Mechanical,Graduate,Middle,No,87.14,10.66,50.91,53.78,29.07,No,No,52.62
+STU0005,Female,22,Management,Graduate,High,No,85.97,9.58,71.96,100.0,15.66,No,Yes,60.05
+STU0006,Female,23,Computer Science,Graduate,Middle,Yes,82.85,16.22,54.13,100.0,33.92,No,No,77.6
+STU0007,Male,18,Management,Post Graduate,High,No,66.91,10.51,34.06,97.92,20.61,No,No,54.59
+STU0008,Male,21,Electronics,Graduate,High,Yes,89.2,,70.69,79.3,33.43,No,No,80.36
+STU0009,Male,19,Management,High School,Middle,Yes,70.47,8.88,52.35,95.76,29.31,Yes,No,54.39
+STU0010,Female,23,Electronics,Post Graduate,Low,Yes,83.96,11.65,53.79,88.61,39.9,No,No,63.41
+STU0011,Male,22,Electronics,Graduate,Middle,No,79.19,13.3,82.01,87.92,30.65,Yes,No,82.64
+STU0012,Female,17,Computer Science,Post Graduate,Middle,Yes,100.0,16.04,64.52,68.43,26.62,No,No,63.04
+STU0013,Female,21,Computer Science,High School,Middle,Yes,84.69,5.85,47.77,71.89,30.77,Yes,No,50.39
+STU0014,Female,20,Electronics,Graduate,Low,Yes,79.27,15.73,56.04,77.43,24.22,No,Yes,55.15
+STU0015,Male,21,Civil,Diploma,Middle,Yes,64.09,16.37,61.9,100.0,33.46,Yes,No,57.41
+STU0016,Male,17,Management,Graduate,Middle,Yes,94.92,4.62,88.83,100.0,38.4,No,Yes,63.91
+STU0017,Female,20,Computer Science,Graduate,Middle,Yes,79.86,10.9,88.23,99.64,19.31,Yes,No,73.36
+STU0018,Male,17,Electronics,High School,Middle,Yes,62.21,14.5,,74.44,34.87,No,No,71.83
+STU0019,Male,18,Computer Science,Diploma,Low,No,91.01,16.44,75.75,83.28,29.42,No,Yes,66.73
+STU0020,Male,21,Management,Diploma,Middle,Yes,74.44,26.73,66.11,,8.76,No,Yes,71.81
+STU0021,Female,18,Mechanical,High School,Middle,Yes,100.0,14.7,70.19,75.25,33.39,Yes,Yes,60.16
+STU0022,Male,19,Mechanical,High School,High,Yes,71.55,17.14,88.05,97.27,32.36,No,No,71.53
+STU0023,Male,19,Civil,Diploma,High,Yes,73.3,14.47,84.1,65.35,28.99,No,No,71.06
+STU0024,Female,21,Electronics,Graduate,Middle,No,71.77,18.16,68.9,80.58,23.69,No,No,63.41
+STU0025,Male,17,Electronics,High School,Middle,Yes,64.12,10.53,84.16,86.16,31.9,No,Yes,67.15
+STU0026,Female,17,Computer Science,Graduate,Middle,Yes,78.14,12.43,73.17,90.08,30.78,No,No,72.83
+STU0027,Female,19,Electronics,High School,High,Yes,100.0,21.18,73.77,68.73,31.27,No,No,75.59
+STU0028,Male,20,Management,Diploma,Low,Yes,74.38,11.32,76.67,100.0,43.54,Yes,No,69.46
+STU0029,Female,23,Computer Science,Graduate,High,Yes,82.06,14.76,72.66,69.47,15.66,No,No,60.43
+STU0030,Male,20,Electronics,Graduate,Low,Yes,68.34,19.29,34.51,84.4,39.38,Yes,Yes,58.79
+STU0031,Female,23,Computer Science,Graduate,Middle,Yes,81.84,12.71,59.19,85.7,36.35,Yes,No,68.39
+STU0032,Female,17,Electronics,Graduate,High,Yes,58.23,10.13,61.81,77.54,32.81,Yes,No,59.09
+STU0033,Male,23,Computer Science,High School,Middle,No,90.77,8.59,66.59,75.97,31.17,No,No,64.68
+STU0034,Male,21,Civil,Post Graduate,Middle,Yes,78.96,6.37,55.76,85.92,35.54,Yes,No,63.38
+STU0035,Male,20,Civil,Graduate,Middle,Yes,81.47,,97.1,82.59,41.11,Yes,Yes,76.1
+STU0036,Female,19,Management,Post Graduate,Middle,No,93.92,11.37,60.56,100.0,42.01,No,Yes,64.37
+STU0037,Female,17,Mechanical,High School,Low,Yes,70.52,16.75,74.46,82.55,13.4,No,No,50.84
+STU0038,Male,21,Electronics,Graduate,Middle,Yes,82.08,14.59,67.28,93.17,35.91,No,No,73.53
+STU0039,Female,19,Management,Post Graduate,High,Yes,64.59,11.91,64.65,69.7,27.45,No,Yes,61.94
+STU0040,Female,18,Computer Science,Graduate,Low,Yes,61.18,12.46,59.82,85.88,40.01,No,Yes,61.47
+STU0041,Female,20,Computer Science,Post Graduate,Low,Yes,100.0,17.7,61.78,100.0,23.31,Yes,No,81.86
+STU0042,Male,20,Electronics,Post Graduate,Middle,Yes,84.05,,61.75,54.19,37.92,No,Yes,61.07
+STU0043,Male,17,Computer Science,Graduate,Middle,Yes,93.8,19.56,82.28,86.75,36.63,No,No,86.65
+STU0044,Male,17,Civil,High School,Low,Yes,96.18,20.58,53.37,89.91,49.95,No,No,86.48
+STU0045,Female,22,Mechanical,High School,Middle,Yes,81.35,8.3,67.57,76.95,35.37,No,No,62.77
+STU0046,Male,22,Computer Science,Graduate,Low,Yes,79.05,10.54,86.37,66.72,43.89,Yes,No,67.39
+STU0047,Male,17,Management,Post Graduate,Low,No,66.88,,49.47,100.0,26.24,No,No,53.68
+STU0048,Male,17,Computer Science,Graduate,Low,Yes,74.31,3.58,25.0,90.7,30.79,No,No,50.99
+STU0049,Male,21,Mechanical,High School,Middle,Yes,78.75,13.79,71.8,79.66,35.19,No,No,67.51
+STU0050,Female,21,Electronics,Graduate,Middle,Yes,79.15,15.49,68.17,86.0,31.19,Yes,Yes,67.89
+STU0051,Female,17,Electronics,Graduate,Middle,Yes,75.49,10.61,84.54,85.65,24.71,No,No,67.82
+STU0052,Male,22,Management,High School,Low,No,87.11,17.91,46.2,72.32,34.59,No,No,56.94
+STU0053,Male,23,Civil,Diploma,Low,Yes,81.66,11.18,55.21,93.16,30.32,No,No,62.33
+STU0054,Male,21,Computer Science,Post Graduate,Middle,Yes,92.51,22.7,47.55,85.63,29.08,No,No,66.79
+STU0055,Male,22,Electronics,Diploma,Middle,Yes,84.59,14.96,51.77,86.13,26.04,No,No,54.7
+STU0056,Male,21,Computer Science,Graduate,Low,Yes,64.57,11.69,58.13,91.43,36.63,Yes,No,72.62
+STU0057,Male,23,Mechanical,Post Graduate,Low,Yes,93.36,14.56,95.59,100.0,34.68,Yes,No,91.1
+STU0058,Male,20,Electronics,High School,Low,No,89.87,26.35,65.16,80.59,37.19,Yes,No,81.53
+STU0059,Female,17,Civil,Graduate,Middle,Yes,99.51,22.53,94.26,,37.61,No,No,88.51
+STU0060,Male,17,Civil,Diploma,High,Yes,69.48,5.87,48.32,100.0,25.79,Yes,Yes,46.67
+STU0061,Female,21,Mechanical,Graduate,Middle,Yes,78.72,9.15,74.87,81.41,32.77,No,Yes,60.51
+STU0062,Male,21,Civil,Diploma,Middle,Yes,73.86,19.55,62.83,80.83,42.37,Yes,No,67.6
+STU0063,Female,17,Civil,Post Graduate,High,Yes,93.91,8.21,88.26,88.16,18.71,No,No,57.71
+STU0064,Male,20,Electronics,Diploma,Low,No,,10.86,89.84,100.0,50.0,Yes,No,74.63
+STU0065,Male,19,Management,High School,Low,Yes,,9.36,62.33,100.0,28.13,Yes,No,62.33
+STU0066,Female,20,Civil,Graduate,Middle,Yes,91.35,10.27,98.0,80.01,33.19,No,No,74.52
+STU0067,Male,22,Computer Science,Graduate,Middle,No,71.56,14.89,76.42,100.0,28.6,No,No,68.81
+STU0068,Male,21,Computer Science,Diploma,High,No,57.8,11.68,55.06,70.27,39.38,Yes,No,57.14
+STU0069,Female,22,Civil,Diploma,Middle,Yes,91.15,17.21,64.05,89.76,31.1,No,No,73.81
+STU0070,Male,22,Electronics,Graduate,Middle,Yes,77.83,18.9,82.89,96.39,34.08,Yes,No,83.35
+STU0071,Female,20,Management,Post Graduate,High,No,77.84,10.63,62.43,79.01,36.8,No,Yes,58.67
+STU0072,Male,23,Electronics,Graduate,High,Yes,69.44,18.31,81.75,86.87,39.13,No,No,83.02
+STU0073,Female,18,Computer Science,Graduate,Middle,Yes,60.83,21.4,68.0,75.31,42.55,Yes,No,74.93
+STU0074,Female,20,Civil,High School,Middle,Yes,92.39,3.25,96.93,69.21,38.71,Yes,No,73.52
+STU0075,Female,17,Electronics,Post Graduate,Low,Yes,87.85,14.72,73.75,72.09,35.15,No,No,71.94
+STU0076,Female,22,Management,High School,Middle,Yes,77.48,9.61,91.68,80.03,22.6,No,No,68.73
+STU0077,Male,23,Computer Science,Graduate,High,Yes,80.23,10.0,81.99,80.66,38.2,Yes,No,74.31
+STU0078,Female,23,Management,Graduate,Low,Yes,70.42,14.85,67.1,72.91,22.09,No,No,65.14
+STU0079,Female,20,Management,Graduate,Low,Yes,67.07,12.46,68.06,85.8,19.23,No,No,62.64
+STU0080,Female,19,Computer Science,,Middle,Yes,73.8,16.92,79.36,93.11,22.93,No,No,69.87
+STU0081,Female,21,Management,Diploma,Middle,No,89.63,7.98,64.37,,32.86,No,No,64.11
+STU0082,Female,17,Mechanical,Post Graduate,Low,Yes,89.07,10.56,60.41,58.22,33.82,Yes,No,62.57
+STU0083,Male,22,Computer Science,Diploma,Middle,Yes,70.38,13.46,71.69,65.96,38.76,No,No,75.64
+STU0084,Male,17,Civil,Graduate,Middle,Yes,63.17,13.53,54.72,72.99,41.96,No,No,61.99
+STU0085,Male,21,Computer Science,Post Graduate,Low,Yes,76.49,18.56,48.46,100.0,31.35,Yes,No,70.42
+STU0086,Female,23,Electronics,Graduate,Middle,Yes,80.87,13.18,62.33,79.11,27.52,No,Yes,68.99
+STU0087,Female,20,Computer Science,Diploma,Middle,Yes,64.34,9.7,67.03,83.2,37.67,No,Yes,58.14
+STU0088,Female,17,Civil,Diploma,Low,Yes,78.42,9.68,,65.89,22.64,No,Yes,55.02
+STU0089,Male,19,Electronics,High School,High,Yes,69.82,16.61,83.93,53.95,19.24,No,No,59.06
+STU0090,Female,22,Electronics,Graduate,Middle,Yes,86.33,12.35,38.91,56.73,27.02,No,No,50.02
+STU0091,Female,22,Management,Graduate,High,Yes,71.6,14.14,68.89,96.28,25.66,Yes,No,60.7
+STU0092,Female,19,Computer Science,High School,High,Yes,97.82,5.91,49.12,85.33,29.81,No,No,51.26
+STU0093,Male,21,Mechanical,Graduate,High,Yes,91.25,8.8,71.89,83.17,29.89,Yes,No,64.81
+STU0094,Male,17,Computer Science,Diploma,High,Yes,89.26,10.82,62.53,84.45,34.66,No,No,77.83
+STU0095,Male,19,Electronics,Post Graduate,Low,Yes,66.99,16.25,44.79,92.69,31.49,Yes,No,63.07
+STU0096,Female,20,Computer Science,Diploma,Low,Yes,59.14,8.02,65.42,87.86,22.07,No,No,46.64
+STU0097,Male,21,Computer Science,Graduate,Low,Yes,100.0,15.3,73.6,70.01,31.23,No,No,76.09
+STU0098,Female,22,Electronics,Graduate,Low,Yes,74.18,15.09,49.72,58.82,25.72,No,Yes,50.97
+STU0099,Male,23,Electronics,Graduate,High,Yes,85.12,14.51,77.33,66.42,23.45,No,No,63.19
+STU0100,Female,21,Management,Graduate,High,Yes,100.0,3.77,68.93,84.87,36.31,Yes,No,68.32
+STU0101,Male,22,Electronics,High School,High,Yes,62.24,19.41,78.69,,34.47,No,Yes,73.28
+STU0102,Female,20,Computer Science,,Low,Yes,72.13,7.69,64.32,99.2,22.41,No,No,58.91
+STU0103,Female,21,Computer Science,Graduate,Middle,Yes,43.66,8.21,64.54,71.31,43.35,No,No,65.69
+STU0104,Female,22,Civil,Graduate,High,Yes,80.11,10.8,69.53,65.77,43.4,No,No,71.74
+STU0105,Female,20,Electronics,Post Graduate,Low,Yes,80.58,12.88,80.88,60.45,24.53,Yes,No,70.16
+STU0106,Male,20,Mechanical,High School,Middle,Yes,71.82,8.97,67.27,94.61,30.25,No,No,56.68
+STU0107,Male,21,Computer Science,Graduate,Middle,No,73.09,18.68,60.08,92.08,44.91,Yes,No,72.06
+STU0108,Male,23,Electronics,Diploma,Middle,Yes,67.07,26.18,60.32,67.29,38.54,No,No,75.31
+STU0109,Female,22,Civil,High School,Middle,Yes,99.11,,69.86,69.37,29.74,No,No,65.25
+STU0110,Male,17,Electronics,Diploma,Low,Yes,92.23,8.16,75.98,81.14,35.9,Yes,No,66.17
+STU0111,Male,21,Mechanical,Diploma,Middle,Yes,74.75,13.43,65.41,52.56,34.5,Yes,No,67.24
+STU0112,Male,21,Management,Graduate,Low,Yes,77.16,,79.54,83.2,31.42,No,No,80.5
+STU0113,Female,17,Computer Science,Graduate,Middle,Yes,72.44,18.58,70.63,73.61,23.83,Yes,Yes,65.68
+STU0114,Female,22,Mechanical,Graduate,Middle,No,62.19,17.04,67.22,98.08,41.28,Yes,No,72.72
+STU0115,Female,20,Mechanical,High School,Low,Yes,92.64,15.96,61.63,82.33,31.07,Yes,No,73.11
+STU0116,Female,17,Management,Post Graduate,Low,No,78.22,15.15,94.35,,36.26,Yes,No,73.32
+STU0117,Female,18,Civil,Graduate,Middle,Yes,70.11,9.17,60.14,,40.81,No,No,50.03
+STU0118,Male,22,Computer Science,Graduate,Low,No,66.12,23.41,59.03,92.86,32.03,No,Yes,60.77
+STU0119,Female,21,Mechanical,High School,Low,Yes,72.31,4.64,64.77,96.42,29.78,No,No,59.58
+STU0120,Male,23,Electronics,Post Graduate,Middle,Yes,84.91,15.93,50.87,88.46,33.89,Yes,No,72.66
+STU0121,Male,17,Computer Science,Diploma,Low,Yes,90.18,11.6,63.08,69.8,41.6,Yes,No,65.69
+STU0122,Male,17,Electronics,Post Graduate,Low,Yes,75.61,20.08,62.79,81.13,37.76,No,No,84.6
+STU0123,Female,19,Computer Science,Graduate,Middle,Yes,56.2,22.43,87.95,78.68,42.95,No,No,89.72
+STU0124,Female,22,Electronics,Graduate,High,Yes,71.58,15.67,69.5,82.53,36.15,Yes,No,73.97
+STU0125,Female,17,Electronics,Graduate,Middle,No,69.05,14.99,73.05,72.54,31.63,No,Yes,55.48
+STU0126,Male,23,Electronics,High School,Middle,Yes,64.31,18.62,98.0,88.03,33.91,Yes,No,76.01
+STU0127,Male,22,Electronics,Diploma,Middle,Yes,65.94,12.48,49.21,71.32,33.69,No,Yes,49.92
+STU0128,Female,20,Electronics,Graduate,Middle,Yes,72.05,16.55,65.16,100.0,29.43,No,No,79.6
+STU0129,Female,20,Electronics,,High,Yes,87.76,10.27,44.81,95.15,33.93,Yes,Yes,51.3
+STU0130,Male,17,Management,Diploma,Low,No,49.77,16.23,62.69,84.0,32.79,No,No,52.63
+STU0131,Female,17,Civil,Graduate,Middle,Yes,63.09,11.21,75.1,74.09,22.26,No,No,59.47
+STU0132,Male,17,Management,High School,Middle,Yes,65.29,16.41,54.55,96.77,28.12,No,No,60.14
+STU0133,Female,20,Mechanical,Graduate,High,Yes,98.45,12.19,59.58,98.01,32.99,Yes,No,70.53
+STU0134,Male,20,Electronics,Graduate,Middle,No,96.76,17.88,52.49,81.42,25.59,Yes,No,60.34
+STU0135,Female,17,Mechanical,Graduate,Middle,Yes,68.47,16.52,62.92,99.49,32.32,Yes,No,69.89
+STU0136,Male,20,Computer Science,Diploma,Middle,Yes,78.7,11.69,71.41,94.6,32.64,Yes,No,69.56
+STU0137,Male,20,Computer Science,Graduate,Middle,Yes,,10.99,63.37,76.98,27.39,Yes,No,63.2
+STU0138,Female,22,Management,Post Graduate,Low,No,81.97,15.73,65.31,97.15,37.35,No,No,72.25
+STU0139,Female,19,Computer Science,Graduate,Middle,Yes,49.96,13.35,85.55,88.59,29.86,Yes,No,78.64
+STU0140,Male,18,Computer Science,High School,Middle,Yes,70.47,9.13,80.36,56.75,30.58,Yes,Yes,55.62
+STU0141,Male,22,Computer Science,Graduate,Middle,No,61.29,17.58,65.01,80.36,38.33,No,No,70.88
+STU0142,Female,22,Mechanical,Post Graduate,Low,Yes,71.23,13.82,45.03,100.0,37.37,Yes,No,72.08
+STU0143,Male,23,Computer Science,Graduate,Middle,Yes,74.16,18.11,40.44,59.36,39.05,Yes,No,56.1
+STU0144,Female,23,Management,Graduate,Middle,No,93.33,6.92,60.65,87.03,28.78,No,No,64.14
+STU0145,Female,17,Computer Science,Post Graduate,Middle,Yes,77.2,15.53,48.87,72.75,26.7,No,No,54.32
+STU0146,Male,18,Electronics,Graduate,Middle,Yes,96.17,10.33,52.83,94.72,40.21,No,No,65.83
+STU0147,Female,18,Civil,Post Graduate,Middle,Yes,76.92,,69.06,90.91,30.13,Yes,No,90.69
+STU0148,Female,20,Electronics,Graduate,Middle,Yes,100.0,11.9,75.27,57.33,42.5,No,Yes,74.33
+STU0149,Male,18,Mechanical,Graduate,Low,Yes,66.18,26.98,65.87,92.63,39.01,No,No,68.97
+STU0150,Female,21,Civil,Post Graduate,High,Yes,83.08,21.97,55.42,88.75,24.57,Yes,No,75.49
+STU0151,Male,22,Civil,Graduate,Middle,Yes,81.61,11.85,62.22,75.36,37.66,No,No,66.25
+STU0152,Female,21,Computer Science,Graduate,Middle,Yes,70.91,21.79,60.06,88.2,33.1,No,No,66.0
+STU0153,Male,23,Management,Post Graduate,High,Yes,64.5,15.52,49.46,71.45,35.91,No,Yes,54.91
+STU0154,Male,18,Civil,High School,High,Yes,91.73,11.46,47.26,77.79,44.41,Yes,No,71.31
+STU0155,Male,19,Mechanical,High School,High,Yes,94.93,10.75,62.52,51.59,39.55,No,Yes,61.07
+STU0156,Male,17,Civil,Graduate,Middle,Yes,56.33,6.23,68.15,72.84,27.48,Yes,No,61.58
+STU0157,Female,20,Management,Graduate,Low,Yes,88.04,15.23,75.63,69.78,46.55,Yes,Yes,73.59
+STU0158,Female,17,Computer Science,Graduate,Low,Yes,100.0,14.45,61.91,87.71,33.99,Yes,No,73.01
+STU0159,Female,20,Computer Science,Diploma,Middle,Yes,78.03,21.39,61.4,72.28,38.87,Yes,No,75.56
+STU0160,Male,23,Mechanical,Post Graduate,Middle,Yes,61.99,7.54,56.42,94.23,33.43,Yes,No,55.65
+STU0161,Female,18,Computer Science,High School,High,Yes,90.72,23.01,60.76,69.93,36.62,Yes,No,77.01
+STU0162,Female,21,Civil,Post Graduate,High,Yes,89.81,9.43,55.75,73.38,19.36,Yes,No,54.59
+STU0163,Male,23,Electronics,High School,Middle,Yes,75.61,14.48,76.14,83.93,27.98,Yes,Yes,56.76
+STU0164,Male,19,Civil,Graduate,Middle,Yes,83.63,14.6,52.74,79.39,34.4,No,No,66.11
+STU0165,Female,23,Civil,Graduate,Low,,64.46,15.07,81.48,74.52,31.14,No,No,65.16
+STU0166,Male,17,Electronics,Graduate,High,Yes,86.98,7.48,78.68,100.0,27.88,No,No,74.6
+STU0167,Male,20,Management,Post Graduate,Middle,No,87.19,16.33,53.44,79.55,38.19,No,No,72.09
+STU0168,Male,19,Mechanical,Diploma,High,Yes,60.99,,62.53,79.06,31.84,No,No,66.28
+STU0169,Female,18,Management,Diploma,High,Yes,76.02,9.9,59.26,76.23,27.92,No,No,71.88
+STU0170,Male,21,Computer Science,Diploma,Low,Yes,78.22,18.4,70.3,95.46,35.05,Yes,No,68.55
+STU0171,Female,17,Computer Science,Graduate,Low,Yes,90.67,17.35,63.14,74.84,25.88,No,No,64.08
+STU0172,Male,23,Computer Science,Post Graduate,Middle,Yes,72.04,25.67,58.12,78.38,33.2,No,No,73.05
+STU0173,Male,17,Electronics,Graduate,Middle,Yes,57.44,20.08,53.36,57.48,37.46,Yes,Yes,59.35
+STU0174,Female,17,Management,High School,Middle,Yes,85.71,26.06,77.14,54.41,17.97,No,No,70.82
+STU0175,Male,19,Civil,Graduate,Low,Yes,80.86,1.65,60.03,85.78,39.05,No,No,56.24
+STU0176,Female,18,Computer Science,Post Graduate,Low,No,61.55,19.31,,73.98,33.3,Yes,Yes,72.74
+STU0177,Female,23,Electronics,Graduate,Middle,Yes,100.0,18.61,84.85,80.6,38.61,No,No,88.42
+STU0178,Male,23,Electronics,Post Graduate,Middle,Yes,89.43,,57.27,90.45,31.8,Yes,No,64.7
+STU0179,Male,20,Electronics,Diploma,High,Yes,72.5,17.74,58.24,66.91,27.39,No,Yes,58.45
+STU0180,Male,21,Electronics,Diploma,High,No,62.11,22.11,73.96,98.34,18.68,Yes,No,74.3
+STU0181,Male,18,Computer Science,Graduate,Middle,Yes,88.58,17.52,67.12,88.17,32.15,Yes,No,82.53
+STU0182,Female,21,Civil,Graduate,Middle,No,53.12,22.77,56.95,93.01,28.3,No,No,61.13
+STU0183,Male,23,Management,Post Graduate,Middle,Yes,86.45,18.78,49.46,81.79,31.18,No,No,60.99
+STU0184,Male,23,Electronics,Graduate,Middle,Yes,100.0,22.57,75.25,61.83,34.41,Yes,No,77.54
+STU0185,Female,17,Mechanical,Graduate,Middle,No,81.69,11.55,65.89,67.21,24.31,No,No,52.69
+STU0186,Male,20,Management,Graduate,Middle,Yes,68.8,,77.2,60.08,38.83,Yes,No,62.16
+STU0187,Male,23,Computer Science,Post Graduate,Middle,Yes,91.45,18.76,59.58,79.82,24.27,No,No,62.78
+STU0188,Male,20,Management,Post Graduate,Middle,No,75.95,14.71,44.63,81.85,30.19,No,No,68.33
+STU0189,Male,17,Management,Graduate,Middle,Yes,76.63,17.41,53.19,69.02,39.78,Yes,No,63.41
+STU0190,Female,23,Mechanical,Diploma,High,Yes,92.0,9.88,62.53,82.86,29.78,Yes,No,69.3
+STU0191,Female,19,Electronics,Diploma,Middle,Yes,88.26,22.24,71.58,84.23,31.29,Yes,No,75.62
+STU0192,Male,22,Computer Science,High School,Low,No,,14.84,66.63,77.77,44.28,No,Yes,56.08
+STU0193,Male,20,Electronics,Post Graduate,Low,Yes,,15.13,60.14,70.12,29.76,No,No,65.32
+STU0194,Female,17,Computer Science,Post Graduate,Middle,Yes,78.36,14.03,93.25,91.01,40.32,Yes,No,90.97
+STU0195,Male,22,Mechanical,Graduate,Low,Yes,82.57,21.25,73.53,68.88,28.46,Yes,No,71.01
+STU0196,Male,23,Electronics,High School,High,Yes,75.2,15.32,52.37,83.61,46.1,Yes,No,62.79
+STU0197,Male,23,Mechanical,Post Graduate,Middle,Yes,100.0,21.6,50.34,81.08,33.5,Yes,No,79.47
+STU0198,Male,17,Computer Science,Post Graduate,High,Yes,65.86,21.12,66.99,87.85,34.69,No,No,77.06
+STU0199,Male,21,Computer Science,Graduate,Low,Yes,79.86,14.9,66.11,70.69,29.4,Yes,No,55.07
+STU0200,Female,22,Computer Science,High School,Middle,Yes,69.06,13.45,60.98,98.14,34.66,No,No,71.07
+STU0201,Female,19,Civil,Graduate,Middle,No,74.52,11.21,58.54,,26.06,Yes,No,53.39
+STU0202,Female,19,Computer Science,High School,Middle,Yes,84.01,14.25,41.96,77.49,36.93,No,No,64.23
+STU0203,Male,21,Mechanical,Graduate,Middle,Yes,81.02,14.79,70.25,100.0,35.97,No,No,65.61
+STU0204,Female,18,Computer Science,High School,High,Yes,89.32,19.7,70.17,,35.74,Yes,No,74.44
+STU0205,Male,17,Computer Science,High School,Low,Yes,81.72,18.17,83.49,83.37,32.13,No,No,74.37
+STU0206,Male,21,Electronics,Post Graduate,High,Yes,94.03,12.35,46.02,83.01,29.66,No,Yes,69.25
+STU0207,Female,23,Electronics,Graduate,High,Yes,90.27,14.47,55.01,69.26,33.62,No,No,73.23
+STU0208,Female,19,Management,Post Graduate,Low,Yes,87.13,,62.2,77.43,43.48,No,No,73.56
+STU0209,Female,23,Management,Post Graduate,Middle,Yes,86.83,14.75,61.1,79.77,26.93,No,No,59.01
+STU0210,Female,18,Computer Science,Post Graduate,Low,Yes,73.45,22.42,61.63,96.85,39.77,No,No,68.92
+STU0211,Male,23,Computer Science,Diploma,Middle,Yes,60.59,21.28,61.77,56.86,25.86,Yes,Yes,52.43
+STU0212,Female,20,Mechanical,Graduate,Middle,Yes,80.83,15.27,56.97,79.64,35.41,No,No,71.83
+STU0213,Female,21,Computer Science,Diploma,Middle,No,85.74,7.93,79.44,46.77,27.81,No,Yes,53.42
+STU0214,Male,21,Computer Science,Post Graduate,Middle,Yes,87.41,19.97,53.49,,24.52,No,No,72.76
+STU0215,Female,21,Mechanical,Graduate,High,Yes,69.13,26.06,74.57,100.0,28.48,No,Yes,77.97
+STU0216,Female,23,Electronics,Post Graduate,Middle,No,65.53,11.28,94.12,85.49,25.45,No,No,66.04
+STU0217,Female,18,Electronics,High School,Low,Yes,80.24,19.14,,48.39,33.31,No,Yes,57.3
+STU0218,Female,18,Computer Science,Graduate,Low,Yes,79.79,11.13,72.72,74.05,36.82,No,No,60.27
+STU0219,Female,18,Computer Science,Graduate,Middle,Yes,73.31,24.64,83.95,85.84,30.27,No,No,92.0
+STU0220,Male,21,Management,Diploma,High,Yes,79.23,9.12,61.83,99.47,30.74,No,No,78.7
+STU0221,Female,21,Civil,High School,Middle,Yes,66.37,23.9,61.04,69.75,30.88,No,No,69.31
+STU0222,Male,23,Computer Science,High School,Low,Yes,75.83,11.37,66.98,56.26,31.7,No,No,54.67
+STU0223,Male,20,Electronics,Graduate,Middle,No,69.12,10.86,60.78,98.29,40.15,Yes,No,57.66
+STU0224,Male,23,Computer Science,Graduate,Middle,Yes,92.34,15.86,62.95,71.57,26.46,Yes,No,67.56
+STU0225,Female,18,Civil,Diploma,Low,Yes,71.74,21.21,52.14,79.74,25.67,No,No,54.3
+STU0226,Male,17,Computer Science,Graduate,Middle,Yes,98.67,16.85,63.49,86.75,25.79,No,Yes,72.07
+STU0227,Female,21,Civil,Post Graduate,Middle,Yes,71.4,16.97,75.34,100.0,22.37,Yes,No,78.16
+STU0228,Male,23,Management,Graduate,Middle,Yes,65.72,11.33,,87.6,22.26,No,No,64.22
+STU0229,Female,19,Management,Graduate,Middle,Yes,93.13,21.18,60.38,93.74,29.42,Yes,No,85.66
+STU0230,Female,22,Electronics,Diploma,High,Yes,84.06,,50.47,89.96,17.93,Yes,No,69.06
+STU0231,Female,19,Electronics,Graduate,Middle,No,71.21,6.76,65.45,59.7,33.58,Yes,No,54.56
+STU0232,Male,23,Computer Science,High School,Middle,Yes,76.59,13.07,39.25,98.48,44.91,No,No,57.03
+STU0233,Female,23,Electronics,High School,Middle,Yes,72.47,11.95,52.47,92.47,34.61,No,No,58.78
+STU0234,Male,19,Computer Science,Post Graduate,Middle,Yes,87.4,22.85,74.0,41.96,34.41,No,No,79.24
+STU0235,Male,17,Mechanical,Graduate,High,No,65.66,13.23,69.76,75.56,42.99,Yes,Yes,67.71
+STU0236,Male,18,Computer Science,Graduate,High,No,83.99,23.7,80.43,87.78,24.48,No,No,75.42
+STU0237,Female,17,Mechanical,High School,Low,No,85.93,1.79,64.7,99.83,36.22,No,No,57.01
+STU0238,Female,19,Electronics,Graduate,Middle,Yes,89.34,14.62,70.77,95.35,31.27,No,No,76.05
+STU0239,Female,21,Electronics,Graduate,Middle,Yes,83.95,23.49,79.75,94.7,25.06,No,No,75.83
+STU0240,Male,21,Computer Science,Diploma,Middle,Yes,80.69,17.0,53.74,82.97,34.59,No,No,61.47
+STU0241,Male,18,Mechanical,Diploma,High,Yes,85.7,10.23,63.96,86.41,22.82,No,No,70.84
+STU0242,Male,19,Computer Science,High School,Middle,Yes,76.25,5.67,57.58,100.0,33.58,No,No,68.16
+STU0243,Male,20,Computer Science,Graduate,High,Yes,74.54,25.93,72.49,,25.0,No,No,79.19
+STU0244,Female,19,Electronics,Graduate,Low,Yes,80.56,10.25,72.31,91.41,29.84,Yes,Yes,68.33
+STU0245,Female,17,Electronics,Graduate,High,Yes,76.68,18.15,62.94,94.9,24.64,No,No,72.11
+STU0246,Female,21,Computer Science,Post Graduate,Middle,Yes,89.0,8.35,64.21,84.73,37.38,No,No,71.98
+STU0247,Female,17,Civil,Graduate,Low,Yes,70.41,14.46,77.84,98.11,23.15,No,No,76.87
+STU0248,Female,23,Electronics,Diploma,High,Yes,85.74,13.41,77.1,,33.18,No,No,64.73
+STU0249,Female,17,Management,Graduate,Middle,Yes,95.35,21.98,84.6,,33.46,No,No,80.18
+STU0250,Male,21,Electronics,Graduate,Middle,Yes,79.97,7.65,74.0,64.55,50.0,Yes,No,68.2
+STU0251,Female,22,Computer Science,Graduate,Middle,Yes,87.08,14.06,74.62,71.0,33.36,Yes,No,75.46
+STU0252,Female,23,Management,High School,Low,Yes,72.04,21.38,83.52,82.93,43.81,Yes,No,72.19
+STU0253,Male,20,Mechanical,Graduate,High,No,81.9,12.06,75.87,76.93,37.3,No,No,68.8
+STU0254,Male,19,Computer Science,Graduate,Middle,Yes,94.95,19.14,79.24,81.7,36.44,Yes,No,76.23
+STU0255,Female,23,Management,Post Graduate,Middle,Yes,59.96,15.12,65.31,86.35,35.96,No,Yes,62.86
+STU0256,Female,19,Computer Science,Post Graduate,Middle,Yes,85.04,16.42,66.02,74.88,18.62,Yes,No,67.09
+STU0257,Female,21,Electronics,Graduate,Middle,Yes,76.45,4.94,82.24,93.69,46.59,No,Yes,75.14
+STU0258,Male,22,Electronics,High School,Middle,Yes,87.69,18.71,63.08,84.95,33.0,Yes,No,60.23
+STU0259,Female,23,Computer Science,Graduate,High,,83.06,15.71,98.0,97.36,19.58,No,No,72.29
+STU0260,Female,19,Management,Graduate,Middle,Yes,79.14,13.45,82.81,97.81,35.87,Yes,No,71.09
+STU0261,Male,18,Computer Science,Diploma,Middle,No,81.74,17.02,63.21,80.4,25.45,Yes,No,58.84
+STU0262,Male,23,Computer Science,Diploma,Middle,No,78.87,13.95,68.98,64.08,31.35,Yes,No,68.35
+STU0263,Female,19,Mechanical,Graduate,High,Yes,60.71,21.53,53.17,87.52,23.33,Yes,No,67.81
+STU0264,Male,17,Mechanical,Post Graduate,Middle,Yes,79.1,11.19,81.41,75.63,40.12,No,No,64.91
+STU0265,Female,22,Electronics,Post Graduate,High,Yes,96.19,11.49,68.66,64.81,43.63,No,No,76.34
+STU0266,Male,17,Computer Science,Graduate,Low,Yes,83.18,16.85,55.64,88.59,43.97,Yes,No,71.28
+STU0267,Female,22,Civil,Post Graduate,Low,Yes,82.73,23.29,66.47,48.22,31.78,Yes,No,81.55
+STU0268,Female,17,Civil,Graduate,Low,Yes,59.25,10.81,80.6,56.38,28.02,Yes,No,52.1
+STU0269,Female,22,Computer Science,Graduate,Low,Yes,67.01,8.42,74.95,93.86,29.09,No,No,63.35
+STU0270,Male,19,Civil,High School,Middle,Yes,82.62,17.75,60.75,100.0,47.21,Yes,Yes,67.88
+STU0271,Male,18,Computer Science,Graduate,Middle,Yes,75.4,,53.58,90.0,33.25,No,No,58.85
+STU0272,Female,18,Civil,Graduate,Middle,Yes,76.6,8.4,67.25,100.0,35.26,Yes,No,65.15
+STU0273,Male,18,Electronics,Diploma,High,,81.18,19.22,85.09,81.99,33.25,No,No,79.85
+STU0274,Female,23,Civil,Post Graduate,Middle,Yes,92.28,19.87,55.12,83.72,26.21,No,No,60.01
+STU0275,Female,23,Management,Diploma,High,Yes,65.2,14.25,63.77,90.96,40.66,Yes,No,68.33
+STU0276,Male,23,Mechanical,Graduate,Low,Yes,79.72,9.73,81.49,90.0,42.1,No,No,75.8
+STU0277,Female,19,Electronics,Post Graduate,Middle,Yes,51.87,15.12,71.43,88.24,33.96,Yes,No,71.26
+STU0278,Male,21,Computer Science,Graduate,High,Yes,63.57,8.3,62.47,100.0,28.2,Yes,No,63.53
+STU0279,Male,23,Mechanical,Post Graduate,Low,Yes,81.44,11.57,72.72,68.59,19.47,No,Yes,60.71
+STU0280,Female,20,Computer Science,Diploma,Middle,Yes,77.48,20.63,74.41,73.61,29.01,Yes,No,72.89
+STU0281,Female,22,Management,High School,High,Yes,62.07,11.35,51.78,84.19,28.0,No,Yes,47.33
+STU0282,Male,17,Management,Graduate,Middle,Yes,77.01,11.39,55.08,92.83,24.32,Yes,Yes,59.19
+STU0283,Male,18,Mechanical,High School,Middle,Yes,76.38,14.2,57.02,93.63,29.09,No,Yes,63.63
+STU0284,Male,23,Computer Science,Graduate,Low,Yes,84.18,14.16,58.81,89.58,40.3,No,Yes,66.12
+STU0285,Female,21,Management,Graduate,Low,No,77.84,17.62,70.96,76.15,44.32,Yes,No,72.66
+STU0286,Male,20,Electronics,Graduate,Middle,Yes,66.79,18.85,70.69,89.45,36.21,Yes,No,88.04
+STU0287,Male,21,Mechanical,Post Graduate,Middle,Yes,76.99,19.68,62.85,77.64,30.38,No,Yes,73.26
+STU0288,Female,23,Mechanical,High School,Low,Yes,66.61,13.51,46.25,84.84,28.94,No,No,44.23
+STU0289,Female,17,Civil,,Middle,Yes,100.0,,81.88,81.04,31.04,No,No,73.58
+STU0290,Male,20,Mechanical,,Middle,Yes,82.46,15.81,86.76,76.57,19.94,Yes,No,72.68
+STU0291,Female,18,Computer Science,Graduate,Middle,Yes,79.41,4.73,56.15,68.27,31.9,Yes,Yes,45.3
+STU0292,Female,17,Electronics,Graduate,Middle,No,89.87,14.39,72.74,89.43,41.44,Yes,No,79.31
+STU0293,Male,22,Computer Science,Graduate,Middle,Yes,76.88,21.57,56.1,48.43,35.35,No,No,67.26
+STU0294,Male,23,Management,Post Graduate,Middle,Yes,100.0,13.58,73.5,87.24,24.48,Yes,No,77.82
+STU0295,Male,20,Electronics,High School,High,Yes,57.83,13.05,82.6,99.19,36.24,No,Yes,66.19
+STU0296,Female,23,Management,Graduate,High,Yes,93.09,10.35,67.48,96.28,30.14,No,Yes,77.1
+STU0297,Male,19,Mechanical,High School,High,Yes,60.65,16.16,80.53,,31.71,No,No,63.79
+STU0298,Female,22,Civil,Graduate,Middle,Yes,79.91,16.99,66.91,72.33,31.86,No,Yes,62.37
+STU0299,Female,21,Management,Graduate,Middle,Yes,82.3,14.63,72.14,77.01,18.91,No,No,60.29
+STU0300,Female,20,Electronics,High School,Middle,Yes,67.89,14.62,66.36,73.12,41.93,Yes,No,63.3
+STU0301,Female,18,Mechanical,Graduate,Low,Yes,100.0,14.1,61.99,90.4,27.69,No,No,70.08
+STU0302,Male,20,Mechanical,Diploma,Middle,Yes,56.19,15.62,76.66,88.56,41.48,Yes,Yes,70.87
+STU0303,Female,23,Computer Science,Graduate,High,No,63.3,14.67,45.53,100.0,41.22,Yes,No,51.92
+STU0304,Female,22,Mechanical,Post Graduate,Middle,Yes,71.99,10.71,75.46,83.89,39.38,Yes,No,66.55
+STU0305,Male,19,Mechanical,Graduate,High,Yes,90.57,16.2,71.96,90.16,44.76,Yes,No,81.63
+STU0306,Male,23,Computer Science,Graduate,Middle,Yes,67.61,12.88,59.07,70.84,28.16,No,No,62.65
+STU0307,Male,17,Electronics,Post Graduate,Low,Yes,64.73,10.25,71.0,76.92,32.2,Yes,Yes,69.5
+STU0308,Male,21,Computer Science,High School,High,Yes,63.87,15.14,65.34,100.0,35.2,No,No,70.67
+STU0309,Male,18,Computer Science,Diploma,Middle,Yes,85.3,14.01,68.76,95.65,41.4,No,Yes,79.41
+STU0310,Male,17,Computer Science,Post Graduate,Middle,Yes,71.02,26.16,83.31,100.0,45.79,No,No,91.33
+STU0311,Male,21,Civil,Post Graduate,High,Yes,64.51,8.18,67.61,87.8,40.85,No,No,52.93
+STU0312,Male,20,Computer Science,Graduate,Middle,No,87.49,7.65,83.48,98.78,34.78,Yes,No,78.02
+STU0313,Male,18,Management,Post Graduate,Middle,Yes,91.12,13.38,57.74,74.74,32.32,Yes,No,67.0
+STU0314,Male,19,Computer Science,Post Graduate,Low,Yes,65.97,12.83,76.9,91.69,36.42,No,Yes,72.42
+STU0315,Male,22,Electronics,,High,Yes,94.02,14.44,69.04,68.72,45.92,Yes,No,80.67
+STU0316,Male,20,Mechanical,Graduate,Middle,Yes,85.57,20.02,47.37,72.75,35.26,No,No,66.56
+STU0317,Female,18,Computer Science,Diploma,Middle,Yes,89.63,10.14,46.65,63.68,32.19,Yes,Yes,50.22
+STU0318,Male,19,Civil,Post Graduate,Middle,Yes,82.54,10.1,61.16,100.0,33.02,No,No,62.92
+STU0319,Male,20,Computer Science,Graduate,Middle,Yes,89.28,19.97,98.0,88.16,43.61,No,No,87.38
+STU0320,Female,22,Computer Science,Diploma,Middle,Yes,86.07,19.61,56.49,99.43,33.92,Yes,No,73.53
+STU0321,Female,22,Computer Science,Diploma,Middle,Yes,92.68,19.06,66.27,88.66,39.29,No,No,76.82
+STU0322,Male,22,Computer Science,Graduate,Low,Yes,83.58,10.06,83.61,59.08,35.99,No,No,60.1
+STU0323,Male,20,Civil,Graduate,Middle,Yes,84.63,,93.35,82.66,26.27,No,No,77.37
+STU0324,Male,19,Electronics,Post Graduate,Middle,Yes,66.68,10.5,,74.35,25.22,Yes,Yes,62.58
+STU0325,Male,18,Civil,High School,Low,Yes,67.81,13.65,75.88,74.11,34.76,Yes,No,66.58
+STU0326,Male,18,Computer Science,,High,No,62.94,19.64,81.94,73.72,22.57,Yes,Yes,73.99
+STU0327,Female,21,Civil,High School,Middle,Yes,76.36,13.48,42.17,63.45,29.59,Yes,No,50.25
+STU0328,Male,21,Electronics,Diploma,High,Yes,86.94,12.31,64.2,90.98,25.75,No,No,60.3
+STU0329,Male,19,Civil,Graduate,Middle,Yes,83.28,16.08,,85.54,35.64,No,No,72.87
+STU0330,Female,19,Computer Science,Graduate,Middle,Yes,47.66,19.83,58.28,95.65,37.82,No,Yes,62.09
+STU0331,Male,22,Electronics,Post Graduate,Middle,Yes,94.44,,58.92,96.78,26.39,No,Yes,69.61
+STU0332,Female,20,Civil,Graduate,High,Yes,74.89,12.37,76.45,94.37,45.26,No,No,74.6
+STU0333,Male,20,Civil,Graduate,Low,Yes,97.65,9.69,62.9,70.09,18.88,Yes,Yes,63.03
+STU0334,Female,17,Mechanical,High School,Low,Yes,72.36,9.76,81.98,,39.14,Yes,No,70.71
+STU0335,Male,21,Civil,Graduate,Middle,No,93.44,19.57,60.02,69.93,35.57,Yes,No,70.36
+STU0336,Female,22,Computer Science,Graduate,Middle,Yes,79.31,4.32,59.21,96.11,28.6,No,Yes,58.92
+STU0337,Female,23,Computer Science,Graduate,Low,Yes,81.81,13.72,59.6,87.58,37.61,Yes,No,62.39
+STU0338,Male,19,Management,Post Graduate,Low,No,76.17,17.9,67.84,72.54,46.53,No,No,68.09
+STU0339,Female,17,Computer Science,Diploma,Middle,Yes,80.98,23.01,69.5,100.0,31.32,No,No,71.21
+STU0340,Male,21,Management,Post Graduate,Middle,Yes,100.0,15.58,82.56,90.84,37.98,Yes,No,79.86
+STU0341,Female,22,Computer Science,Post Graduate,High,Yes,66.34,16.18,68.48,73.29,38.43,Yes,No,78.0
+STU0342,Male,18,Mechanical,Diploma,High,Yes,75.47,15.47,90.55,80.0,31.4,Yes,No,80.3
+STU0343,Female,19,Computer Science,Graduate,Middle,Yes,67.63,9.49,58.07,64.9,27.42,No,No,49.75
+STU0344,Male,17,Computer Science,Diploma,Low,Yes,80.77,11.94,51.81,89.52,39.29,Yes,No,77.56
+STU0345,Female,21,Electronics,Graduate,Middle,Yes,92.45,12.52,67.62,66.64,28.4,No,No,67.42
+STU0346,Male,19,Computer Science,Diploma,Low,Yes,67.52,16.01,65.19,100.0,24.97,No,No,58.26
+STU0347,Male,20,Computer Science,Post Graduate,High,Yes,79.07,11.14,87.97,92.07,33.4,Yes,No,82.13
+STU0348,Female,23,Computer Science,Graduate,Middle,Yes,79.68,1.0,65.79,84.2,33.34,No,No,58.71
+STU0349,Female,21,Management,Post Graduate,Low,Yes,94.34,14.17,86.05,65.38,36.78,No,No,73.81
+STU0350,Female,17,Civil,Graduate,High,Yes,61.15,19.95,50.69,89.11,32.36,No,Yes,53.66
+STU0351,Male,18,Electronics,Diploma,High,Yes,86.8,4.63,69.33,69.08,37.43,No,No,55.79
+STU0352,Male,17,Computer Science,Diploma,Low,Yes,78.8,5.89,97.72,54.23,32.52,Yes,No,65.04
+STU0353,Male,21,Electronics,Diploma,Low,Yes,98.97,11.41,57.15,68.03,32.09,No,No,61.17
+STU0354,Female,22,Mechanical,Graduate,Middle,Yes,54.69,15.61,85.49,71.23,44.1,No,No,68.33
+STU0355,Female,20,Electronics,Graduate,Middle,Yes,77.17,18.96,64.97,53.48,28.05,No,Yes,56.25
+STU0356,Female,17,Management,High School,Middle,Yes,80.94,5.02,64.78,51.9,9.01,No,No,40.01
+STU0357,Male,22,Computer Science,High School,Middle,Yes,86.19,,95.74,72.98,28.26,No,Yes,70.12
+STU0358,Female,17,Mechanical,Graduate,High,Yes,80.6,19.51,51.87,100.0,31.47,No,Yes,70.27
+STU0359,Male,18,Mechanical,Graduate,High,No,83.29,8.08,68.65,100.0,36.45,Yes,No,67.14
+STU0360,Male,23,Computer Science,Graduate,Middle,Yes,79.73,10.21,73.74,82.75,31.28,No,Yes,63.91
+STU0361,Male,21,Mechanical,High School,Low,Yes,95.16,12.27,75.47,69.73,23.05,No,No,60.05
+STU0362,Female,23,Civil,Post Graduate,Middle,Yes,95.05,14.17,49.76,98.31,26.7,Yes,No,58.0
+STU0363,Male,17,Computer Science,Diploma,Middle,Yes,72.95,10.84,71.15,67.65,39.33,Yes,No,66.38
+STU0364,Female,20,Computer Science,Graduate,Low,Yes,99.69,13.69,65.67,83.15,41.29,Yes,No,75.3
+STU0365,Male,23,Mechanical,Diploma,Low,No,94.81,,48.12,93.41,44.15,Yes,No,70.95
+STU0366,Male,21,Electronics,High School,Middle,Yes,88.01,8.75,85.36,77.18,39.93,No,No,73.78
+STU0367,Male,17,Electronics,Graduate,Middle,Yes,68.63,16.24,77.41,81.27,20.14,Yes,No,66.01
+STU0368,Male,19,Civil,Graduate,Middle,Yes,72.31,13.15,66.9,67.61,29.91,No,Yes,55.25
+STU0369,Male,23,Civil,,Middle,Yes,81.45,10.97,49.9,73.13,39.51,No,Yes,64.26
+STU0370,Female,19,Electronics,Graduate,High,,77.73,21.25,73.63,64.26,46.89,Yes,No,84.63
+STU0371,Male,20,Computer Science,Post Graduate,Middle,No,73.97,18.46,79.88,87.66,38.13,Yes,No,76.84
+STU0372,Male,19,Management,High School,Low,Yes,59.0,5.79,52.43,68.39,26.13,No,No,37.64
+STU0373,Male,18,Management,Diploma,Middle,Yes,81.91,11.52,77.02,60.89,24.0,No,No,65.31
+STU0374,Male,21,Computer Science,High School,Low,Yes,100.0,2.94,69.18,70.65,33.63,No,No,59.3
+STU0375,Male,19,Electronics,Diploma,Middle,No,68.59,21.36,67.55,55.14,33.2,Yes,No,64.12
+STU0376,Female,19,Computer Science,Graduate,High,No,98.65,10.32,55.6,87.96,21.9,Yes,Yes,67.93
+STU0377,Male,22,Electronics,Graduate,Middle,Yes,82.65,12.65,73.22,66.23,29.47,No,No,60.67
+STU0378,Female,21,Computer Science,Post Graduate,Low,Yes,74.67,17.47,68.05,68.69,35.37,Yes,No,75.94
+STU0379,Male,21,Electronics,Diploma,Middle,No,66.25,20.75,59.07,87.96,39.75,No,No,67.26
+STU0380,Male,19,Electronics,Post Graduate,Middle,Yes,72.64,14.85,71.11,75.33,41.93,No,Yes,68.9
+STU0381,Female,22,Computer Science,High School,Low,Yes,65.33,11.94,70.79,89.89,28.89,No,No,62.37
+STU0382,Male,23,Mechanical,Post Graduate,Low,Yes,58.59,14.48,70.64,82.5,44.72,No,No,66.93
+STU0383,Female,18,Computer Science,Graduate,Middle,Yes,81.3,,71.85,52.21,25.82,Yes,No,63.05
+STU0384,Male,17,Electronics,High School,Middle,Yes,91.63,15.37,76.23,83.0,32.04,Yes,No,76.0
+STU0385,Female,22,Computer Science,Graduate,Middle,No,79.71,21.68,92.35,,42.56,Yes,No,88.83
+STU0386,Female,19,Mechanical,High School,Low,Yes,81.05,17.04,79.11,80.59,24.97,No,No,57.09
+STU0387,Female,17,Computer Science,Graduate,Middle,Yes,90.78,3.61,72.75,98.18,23.44,Yes,No,62.81
+STU0388,Female,21,Mechanical,Post Graduate,Middle,Yes,72.57,11.57,57.48,91.18,30.92,No,No,61.4
+STU0389,Male,20,Management,Graduate,Low,Yes,76.0,9.31,64.99,85.87,31.59,No,No,57.87
+STU0390,Female,22,Computer Science,Diploma,Low,Yes,94.06,17.59,64.47,61.78,26.01,No,Yes,59.58
+STU0391,Female,23,Electronics,Graduate,Middle,Yes,,19.06,97.25,89.04,25.7,Yes,No,76.87
+STU0392,Male,21,Electronics,Graduate,High,Yes,84.35,13.07,61.12,72.08,29.23,Yes,No,63.6
+STU0393,Female,19,Computer Science,Graduate,High,Yes,76.53,11.96,47.95,67.53,43.28,Yes,No,63.84
+STU0394,Male,20,Computer Science,Graduate,Low,Yes,89.11,22.21,91.84,73.16,41.76,Yes,No,92.21
+STU0395,Male,17,Civil,Post Graduate,Middle,Yes,69.94,21.64,60.15,76.62,29.95,Yes,Yes,60.32
+STU0396,Female,23,Computer Science,High School,Low,Yes,69.33,8.34,63.92,94.16,37.77,No,No,67.39
+STU0397,Female,19,Electronics,Diploma,Low,Yes,56.25,13.84,63.53,69.29,38.82,Yes,No,53.54
+STU0398,Female,20,Computer Science,Diploma,High,Yes,62.07,8.83,98.0,44.33,27.84,No,No,68.79
+STU0399,Male,17,Electronics,Diploma,Middle,Yes,65.02,6.24,70.49,81.13,33.89,No,No,52.38
+STU0400,Male,18,Management,Graduate,Middle,Yes,98.56,11.96,87.37,50.05,35.35,No,Yes,77.77
+STU0401,Female,17,Electronics,Graduate,Middle,No,85.36,17.42,78.93,80.45,38.25,No,No,82.37
+STU0402,Female,23,Computer Science,,High,Yes,98.39,20.75,57.73,100.0,34.33,Yes,No,85.52
+STU0403,Male,21,Computer Science,High School,Middle,Yes,77.48,14.8,70.03,96.44,37.3,Yes,No,79.76
+STU0404,Male,22,Computer Science,High School,Low,Yes,70.77,16.69,70.98,100.0,18.12,Yes,Yes,62.82
+STU0405,Female,20,Electronics,High School,Middle,Yes,74.33,19.44,70.66,50.7,15.3,Yes,Yes,57.36
+STU0406,Male,22,Civil,High School,Middle,Yes,67.12,19.53,69.46,61.01,33.24,No,No,71.19
+STU0407,Female,19,Civil,Graduate,Middle,Yes,90.51,13.55,79.9,80.94,31.43,No,No,82.92
+STU0408,Male,17,Electronics,Graduate,High,Yes,100.0,15.56,69.25,87.35,38.65,No,No,89.92
+STU0409,Male,22,Computer Science,Post Graduate,Middle,Yes,62.51,14.97,29.15,73.73,42.84,No,No,68.08
+STU0410,Male,23,Management,Graduate,Middle,Yes,60.06,18.19,58.35,82.66,15.14,Yes,No,61.69
+STU0411,Male,20,Computer Science,Post Graduate,Middle,Yes,70.92,9.15,65.63,73.26,36.18,No,No,64.43
+STU0412,Male,23,Civil,High School,Middle,No,77.79,7.39,68.51,63.27,33.01,No,Yes,46.34
+STU0413,Female,22,Civil,High School,Low,Yes,83.88,8.0,80.04,82.07,41.77,No,No,64.47
+STU0414,Male,18,Computer Science,High School,Middle,No,63.37,20.15,79.72,100.0,34.89,No,No,70.66
+STU0415,Female,20,Management,Graduate,Middle,Yes,78.85,7.96,65.2,93.37,35.1,No,No,61.3
+STU0416,Male,23,Computer Science,Graduate,Middle,Yes,85.16,10.7,75.89,71.5,23.65,Yes,No,66.09
+STU0417,Female,20,Computer Science,Graduate,Middle,Yes,73.0,13.4,81.94,58.62,44.92,No,No,75.74
+STU0418,Female,20,Electronics,Post Graduate,Middle,No,97.59,17.52,71.95,84.02,31.07,No,Yes,69.43
+STU0419,Female,22,Computer Science,Diploma,Low,Yes,85.33,20.96,75.53,72.67,30.6,No,Yes,71.17
+STU0420,Female,20,Mechanical,Diploma,Middle,Yes,93.22,13.56,75.03,71.54,36.15,No,No,82.04
+STU0421,Female,17,Management,Graduate,Low,Yes,82.19,18.54,57.44,98.1,46.84,No,No,77.15
+STU0422,Female,21,Mechanical,Diploma,Low,Yes,73.53,12.47,75.38,77.14,42.94,Yes,No,70.18
+STU0423,Male,22,Civil,Diploma,Middle,Yes,79.49,24.67,74.23,86.94,33.61,No,No,86.22
+STU0424,Female,18,Computer Science,Post Graduate,Middle,Yes,77.62,21.06,48.46,66.85,25.11,Yes,No,72.44
+STU0425,Male,21,Mechanical,Graduate,Middle,Yes,97.72,13.45,40.12,74.3,29.91,No,No,55.7
+STU0426,Male,21,Mechanical,Diploma,High,Yes,75.75,2.06,77.35,87.88,24.19,Yes,No,68.94
+STU0427,Female,23,Civil,Post Graduate,Middle,Yes,89.67,8.11,70.2,63.84,28.75,No,No,74.18
+STU0428,Male,23,Mechanical,High School,High,Yes,65.13,7.24,50.46,90.87,36.25,Yes,No,51.82
+STU0429,Female,21,Computer Science,Post Graduate,Low,Yes,75.79,20.85,88.75,76.08,13.64,No,No,73.61
+STU0430,Male,21,Computer Science,Graduate,High,Yes,82.08,17.76,48.99,85.47,25.8,Yes,No,71.37
+STU0431,Male,19,Electronics,Graduate,Middle,Yes,78.6,18.6,69.76,66.79,28.83,Yes,Yes,59.42
+STU0432,Female,19,Computer Science,High School,Low,Yes,70.62,5.94,61.8,80.42,45.32,Yes,No,59.91
+STU0433,Female,20,Computer Science,Graduate,Low,Yes,77.26,12.02,65.94,80.18,34.51,Yes,No,61.23
+STU0434,Male,17,Civil,Graduate,Middle,Yes,76.25,7.99,75.47,70.89,32.12,No,No,64.87
+STU0435,Male,18,Computer Science,Post Graduate,High,Yes,81.9,5.22,80.18,74.24,34.24,No,No,65.22
+STU0436,Male,20,Management,Diploma,Middle,Yes,71.29,9.79,70.53,89.82,28.97,No,No,68.32
+STU0437,Male,19,Computer Science,Post Graduate,Middle,Yes,53.03,11.82,78.03,86.98,27.35,Yes,No,71.69
+STU0438,Female,18,Civil,High School,Middle,Yes,85.6,15.3,59.86,90.44,29.77,No,No,71.86
+STU0439,Female,23,Computer Science,Post Graduate,Low,Yes,78.42,,59.07,72.65,27.66,Yes,No,64.26
+STU0440,Male,17,Computer Science,Graduate,Middle,Yes,84.35,12.43,60.29,91.52,27.44,Yes,No,69.46
+STU0441,Male,23,Computer Science,,Middle,Yes,75.82,6.44,63.07,70.24,28.42,No,No,63.89
+STU0442,Male,17,Electronics,High School,Middle,Yes,61.95,7.02,64.05,84.8,37.33,No,No,53.91
+STU0443,Female,18,Electronics,High School,Low,Yes,65.29,23.62,75.91,91.99,36.34,No,Yes,80.05
+STU0444,Male,17,Computer Science,Diploma,Low,Yes,87.82,17.44,61.72,75.59,33.16,Yes,Yes,66.8
+STU0445,Male,18,Computer Science,High School,Middle,Yes,76.08,16.03,83.52,100.0,34.36,No,No,77.48
+STU0446,Male,23,Mechanical,Graduate,High,Yes,73.93,18.11,81.53,73.03,47.32,Yes,No,88.28
+STU0447,Female,18,Computer Science,High School,Middle,Yes,76.03,14.2,56.9,89.96,24.9,No,No,57.27
+STU0448,Male,19,Electronics,Graduate,High,No,74.62,12.11,79.65,97.68,20.24,Yes,Yes,66.46
+STU0449,Male,20,Management,Post Graduate,Middle,Yes,66.46,10.84,77.97,89.11,19.01,No,No,61.18
+STU0450,Female,23,Management,Post Graduate,High,Yes,76.07,21.22,64.25,53.57,19.25,Yes,No,68.68
+STU0451,Male,17,Computer Science,Diploma,Low,Yes,76.35,17.45,70.57,69.41,37.84,No,Yes,65.74
+STU0452,Male,23,Computer Science,Graduate,High,Yes,74.64,17.37,94.8,79.0,29.99,No,No,85.18
+STU0453,Female,21,Computer Science,Graduate,High,Yes,71.31,11.27,57.73,93.66,30.7,Yes,No,70.17
+STU0454,Male,19,Computer Science,Post Graduate,Middle,No,70.86,14.14,69.97,55.67,25.96,No,No,57.12
+STU0455,Male,21,Mechanical,Graduate,Middle,Yes,40.52,22.14,60.71,55.67,32.31,Yes,No,58.13
+STU0456,Male,21,Electronics,Graduate,Middle,Yes,81.42,17.27,56.8,66.57,31.61,Yes,No,71.56
+STU0457,Male,18,Mechanical,Graduate,Low,Yes,87.31,12.62,75.78,86.22,46.66,No,No,78.13
+STU0458,Male,19,Computer Science,High School,Middle,Yes,82.64,12.92,57.85,78.2,35.97,No,No,58.44
+STU0459,Male,21,Civil,Diploma,High,Yes,81.24,20.01,67.07,82.32,38.26,Yes,No,74.07
+STU0460,Female,20,Electronics,Graduate,Low,Yes,61.44,16.22,63.85,87.62,24.84,No,No,59.03
+STU0461,Male,23,Civil,Graduate,Middle,Yes,88.33,24.59,92.03,86.99,34.39,No,No,92.24
+STU0462,Male,17,Electronics,Diploma,Low,No,95.24,16.47,59.64,82.26,40.77,Yes,Yes,65.61
+STU0463,Female,22,Mechanical,Post Graduate,Middle,Yes,79.05,11.08,66.2,97.7,31.94,Yes,Yes,67.22
+STU0464,Female,19,Computer Science,Graduate,Middle,Yes,99.24,18.17,73.98,97.68,30.8,Yes,No,77.14
+STU0465,Female,20,Civil,Graduate,Low,Yes,93.38,3.19,70.16,61.22,38.25,Yes,No,56.0
+STU0466,Male,20,Management,Post Graduate,Low,Yes,88.49,18.13,71.06,71.88,29.34,No,No,71.92
+STU0467,Male,20,Electronics,Graduate,Middle,No,68.78,12.85,64.41,81.42,31.46,Yes,Yes,55.96
+STU0468,Male,20,Computer Science,Post Graduate,Middle,Yes,76.78,22.23,74.04,84.29,29.07,Yes,Yes,73.24
+STU0469,Male,20,Management,Graduate,Middle,Yes,79.12,13.26,65.45,70.58,26.12,Yes,No,67.55
+STU0470,Male,17,Mechanical,Post Graduate,Middle,Yes,81.31,4.06,62.88,88.83,37.46,No,Yes,62.0
+STU0471,Male,19,Mechanical,Graduate,High,Yes,88.79,1.0,70.62,72.87,22.78,No,No,60.37
+STU0472,Female,22,Electronics,High School,Middle,Yes,77.71,9.65,64.71,85.76,38.43,No,No,62.69
+STU0473,Male,22,Computer Science,High School,Middle,Yes,70.1,26.4,83.63,79.18,39.23,No,No,81.95
+STU0474,Male,23,Management,High School,Low,Yes,61.45,10.32,91.66,88.48,30.03,No,No,77.03
+STU0475,Male,22,Management,Diploma,High,Yes,75.74,21.71,65.56,73.92,32.07,No,No,63.91
+STU0476,Male,21,Mechanical,Graduate,Middle,Yes,93.01,5.81,51.59,99.56,22.26,No,No,62.62
+STU0477,Female,18,Management,Diploma,Middle,Yes,65.98,15.83,50.79,85.64,33.93,Yes,Yes,66.84
+STU0478,Male,23,Civil,High School,Low,No,66.72,14.82,80.56,,31.58,Yes,Yes,63.71
+STU0479,Male,18,Electronics,Diploma,Low,No,80.41,6.7,76.74,56.74,24.08,Yes,Yes,43.65
+STU0480,Male,19,Computer Science,,Middle,Yes,72.77,20.33,41.7,86.12,39.46,Yes,No,70.24
+STU0481,Female,21,Civil,Diploma,Middle,Yes,68.07,15.24,83.22,100.0,28.89,No,No,66.54
+STU0482,Male,19,Electronics,Diploma,Low,Yes,87.86,7.68,70.64,83.3,44.49,Yes,No,80.5
+STU0483,Female,19,Computer Science,Post Graduate,Middle,Yes,54.91,16.61,56.52,,31.47,Yes,Yes,70.0
+STU0484,Female,22,Electronics,Post Graduate,Middle,Yes,86.91,10.85,69.66,81.23,27.64,No,Yes,72.98
+STU0485,Female,19,Computer Science,Post Graduate,High,Yes,75.12,11.59,70.06,,27.5,No,No,65.71
+STU0486,Female,20,Mechanical,High School,High,Yes,92.67,12.2,66.49,97.7,33.91,No,No,64.56
+STU0487,Female,21,Management,High School,Low,Yes,65.84,,75.21,100.0,30.4,No,No,65.95
+STU0488,Male,20,Mechanical,Post Graduate,Low,Yes,69.71,18.15,67.9,89.3,40.44,Yes,No,77.48
+STU0489,Male,22,Electronics,Graduate,High,No,67.56,21.34,58.2,99.9,32.67,No,No,71.48
+STU0490,Male,22,Computer Science,Post Graduate,High,Yes,74.86,14.39,76.8,90.93,29.55,No,No,73.66
+STU0491,Female,23,Mechanical,High School,Middle,Yes,83.59,8.21,50.83,90.23,38.1,Yes,No,57.23
+STU0492,Male,21,Mechanical,Graduate,High,Yes,72.7,11.88,60.51,94.55,39.93,Yes,No,65.81
+STU0493,Female,18,Electronics,Diploma,Middle,Yes,92.02,19.56,75.94,76.93,34.59,Yes,Yes,71.92
+STU0494,Female,20,Computer Science,Graduate,Middle,No,89.8,17.35,77.25,87.12,29.84,Yes,No,84.77
+STU0495,Male,19,Computer Science,High School,High,Yes,75.76,13.29,65.34,76.8,39.11,No,No,73.91
+STU0496,Male,22,Computer Science,Diploma,Middle,Yes,,17.9,64.72,95.75,31.69,Yes,No,69.13
+STU0497,Female,23,Mechanical,Post Graduate,Middle,Yes,78.51,12.46,64.83,100.0,11.62,No,No,71.12
+STU0498,Male,18,Mechanical,Diploma,High,Yes,64.71,12.71,77.12,92.62,31.72,No,No,64.12
+STU0499,Male,17,Computer Science,Post Graduate,Low,Yes,74.56,14.79,73.41,100.0,36.17,Yes,No,68.61
+STU0500,Female,22,Computer Science,Post Graduate,Middle,Yes,81.62,12.15,,92.11,19.95,Yes,No,67.61
+STU0501,Male,22,Electronics,Graduate,Middle,Yes,84.95,4.88,49.1,75.45,27.42,No,No,56.23
+STU0502,Female,19,Computer Science,Post Graduate,Middle,Yes,85.91,10.06,86.32,94.93,36.19,No,No,84.7
+STU0503,Female,22,Management,Graduate,Middle,No,71.2,22.16,67.14,100.0,19.07,Yes,No,61.82
+STU0504,Male,23,Electronics,High School,Middle,No,73.69,15.86,67.44,96.23,19.42,No,No,53.23
+STU0505,Male,23,Computer Science,Graduate,Low,No,82.87,3.28,77.36,45.28,31.24,Yes,No,67.29
+STU0506,Female,19,Mechanical,High School,Low,Yes,79.54,6.48,78.14,90.57,32.19,No,No,60.19
+STU0507,Female,18,Mechanical,Diploma,High,Yes,81.08,13.89,47.69,56.42,23.33,No,No,45.95
+STU0508,Male,17,Mechanical,Graduate,Middle,Yes,89.63,9.99,64.64,100.0,18.17,Yes,No,60.44
+STU0509,Female,20,Electronics,Diploma,Middle,No,88.06,10.75,42.37,83.73,25.18,No,No,41.08
+STU0510,Male,18,Electronics,Post Graduate,Low,Yes,78.92,16.6,49.43,82.85,31.48,Yes,No,62.96
+STU0511,Female,19,Electronics,Graduate,Low,Yes,79.48,22.1,82.13,34.28,28.4,Yes,No,67.38
+STU0512,Male,18,Civil,Diploma,Low,Yes,,10.56,78.57,82.74,34.05,Yes,No,63.88
+STU0513,Male,20,Computer Science,Graduate,Middle,Yes,59.39,16.35,79.1,87.86,24.97,No,No,69.63
+STU0514,Male,23,Management,Graduate,Low,Yes,60.33,7.12,55.12,83.41,35.89,No,No,54.23
+STU0515,Male,17,Mechanical,Graduate,Middle,Yes,,17.47,73.39,88.89,35.77,No,No,71.99
+STU0516,Male,23,Mechanical,Graduate,Low,Yes,65.62,11.85,47.33,81.72,30.73,Yes,Yes,45.92
+STU0517,Female,19,Civil,Graduate,Middle,Yes,84.46,10.28,69.11,90.88,34.24,No,No,65.35
+STU0518,Male,17,Electronics,Diploma,Middle,Yes,78.5,12.18,,69.58,37.08,No,Yes,70.72
+STU0519,Male,21,Management,Diploma,Middle,Yes,73.28,7.99,60.45,89.45,32.81,No,No,64.5
+STU0520,Male,23,Computer Science,Graduate,Middle,Yes,82.77,6.01,68.66,81.24,26.44,No,No,57.09
+STU0521,Female,17,Electronics,Graduate,Low,Yes,92.61,20.61,83.59,64.65,28.17,No,No,72.04
+STU0522,Female,18,Computer Science,Graduate,Low,Yes,71.16,24.08,84.44,50.44,39.51,Yes,No,69.24
+STU0523,Male,23,Electronics,Diploma,Middle,Yes,69.87,14.72,62.14,,26.46,No,No,50.26
+STU0524,Male,20,Electronics,Graduate,Middle,Yes,74.12,10.25,37.33,69.18,17.78,Yes,Yes,36.55
+STU0525,Female,22,Civil,High School,Middle,Yes,83.52,5.43,58.93,75.56,28.84,Yes,Yes,62.83
+STU0526,Female,18,Computer Science,High School,Middle,Yes,,16.95,98.0,66.96,32.54,Yes,No,81.67
+STU0527,Female,18,Computer Science,Diploma,Middle,No,80.07,25.93,80.9,66.86,24.65,No,No,78.15
+STU0528,Male,20,Management,Graduate,Middle,Yes,64.22,15.85,45.41,97.53,40.87,No,No,62.49
+STU0529,Male,21,Management,Graduate,Middle,Yes,69.65,16.22,64.0,83.73,26.41,Yes,Yes,56.94
+STU0530,Female,23,Electronics,Diploma,Middle,Yes,88.16,13.01,66.95,100.0,26.24,No,No,71.22
+STU0531,Male,23,Electronics,Graduate,Low,Yes,94.72,15.6,59.21,87.84,46.51,Yes,No,80.4
+STU0532,Female,23,Computer Science,Graduate,Middle,Yes,70.68,14.37,63.0,91.89,36.77,No,No,75.6
+STU0533,Male,22,Computer Science,Graduate,Middle,No,80.63,19.91,56.87,91.98,29.29,Yes,No,68.83
+STU0534,Male,23,Computer Science,Graduate,High,Yes,74.6,12.45,72.81,91.35,35.2,Yes,No,72.51
+STU0535,Female,20,Civil,High School,Middle,No,,13.28,78.84,89.63,31.68,Yes,No,65.71
+STU0536,Male,23,Computer Science,Graduate,Middle,Yes,56.21,23.07,91.7,97.83,31.0,Yes,Yes,75.27
+STU0537,Female,21,Electronics,Post Graduate,Middle,Yes,74.52,,71.22,78.65,43.38,No,No,73.47
+STU0538,Male,23,Management,Post Graduate,High,Yes,62.69,18.88,75.89,85.51,24.5,Yes,No,76.0
+STU0539,Male,23,Electronics,Graduate,Low,No,66.88,17.24,57.09,86.06,33.12,No,No,62.18
+STU0540,Male,21,Electronics,High School,Middle,Yes,76.65,11.27,77.34,85.76,43.62,No,No,76.67
+STU0541,Male,22,Computer Science,Post Graduate,High,No,94.19,17.79,91.78,89.49,38.96,Yes,No,95.25
+STU0542,Female,22,Management,Diploma,Middle,Yes,52.58,9.0,79.14,75.26,33.02,No,No,54.17
+STU0543,Female,17,Management,Graduate,Middle,,67.06,14.12,66.01,63.93,29.12,Yes,No,56.08
+STU0544,Female,22,Management,Diploma,High,No,100.0,10.52,40.35,100.0,34.27,No,No,67.04
+STU0545,Female,19,Electronics,Post Graduate,Middle,Yes,80.37,18.74,70.07,56.15,29.56,No,Yes,64.46
+STU0546,Male,19,Computer Science,Graduate,Middle,No,93.95,12.52,49.77,78.96,43.41,Yes,No,72.79
+STU0547,Female,22,Electronics,Diploma,Low,,87.28,17.04,96.31,74.24,27.19,No,No,75.97
+STU0548,Female,22,Computer Science,High School,Low,Yes,79.59,19.14,77.52,94.83,39.82,Yes,No,79.42
+STU0549,Male,17,Management,High School,Middle,Yes,85.55,12.78,53.2,86.22,29.93,Yes,No,54.32
+STU0550,Female,23,Management,Graduate,Middle,Yes,80.52,6.63,59.66,68.76,22.61,No,No,51.96
+STU0551,Male,18,Computer Science,Diploma,Middle,Yes,,15.06,59.18,78.38,40.03,Yes,Yes,76.93
+STU0552,Male,21,Electronics,Graduate,Middle,Yes,87.95,9.47,75.37,95.24,36.03,No,Yes,62.52
+STU0553,Female,22,Computer Science,High School,Low,No,71.57,5.95,56.77,83.49,40.79,No,No,47.18
+STU0554,Male,19,Mechanical,Diploma,High,Yes,83.05,7.34,87.96,86.86,32.69,No,No,75.82
+STU0555,Female,19,Management,Post Graduate,Middle,Yes,81.8,,60.56,80.67,38.71,No,No,71.99
+STU0556,Female,17,Management,Graduate,Middle,Yes,86.87,,73.52,100.0,42.61,Yes,No,73.67
+STU0557,Female,19,Computer Science,High School,High,Yes,98.23,6.85,73.85,75.09,30.78,Yes,No,52.28
+STU0558,Male,19,Management,High School,High,Yes,85.35,14.4,38.7,,30.66,No,No,65.64
+STU0559,Male,18,Management,Post Graduate,Middle,Yes,63.61,20.83,84.27,89.42,31.77,Yes,No,74.18
+STU0560,Male,21,Computer Science,Graduate,Middle,Yes,89.33,16.68,75.16,81.76,36.78,No,No,78.08
+STU0561,Female,22,Civil,Graduate,Low,Yes,85.49,24.0,49.79,83.57,41.32,Yes,No,74.47
+STU0562,Male,19,Management,Diploma,Middle,Yes,86.91,18.55,70.29,84.74,24.62,Yes,No,67.37
+STU0563,Male,17,Computer Science,Post Graduate,Middle,Yes,68.14,18.71,72.59,94.71,39.08,No,No,84.88
+STU0564,Male,21,Mechanical,Diploma,High,Yes,67.04,14.07,65.1,59.09,33.78,No,Yes,58.29
+STU0565,Female,20,Civil,Graduate,High,Yes,85.59,15.64,95.37,88.54,30.27,No,No,90.98
+STU0566,Female,20,Civil,High School,Low,Yes,86.37,18.37,47.04,77.23,43.47,Yes,No,66.97
+STU0567,Male,23,Electronics,High School,Middle,Yes,75.19,13.17,75.78,78.06,33.73,Yes,No,62.23
+STU0568,Male,18,Computer Science,Graduate,Low,Yes,85.52,14.41,57.08,100.0,44.14,No,No,77.89
+STU0569,Male,18,Computer Science,Post Graduate,High,Yes,78.71,23.96,56.73,87.49,26.3,Yes,No,84.52
+STU0570,Male,21,Computer Science,Diploma,Low,Yes,80.63,18.25,59.12,72.44,28.42,No,Yes,61.05
+STU0571,Male,20,Computer Science,Post Graduate,Low,Yes,55.22,17.18,88.48,85.02,27.98,No,No,74.57
+STU0572,Female,19,Electronics,Graduate,Low,Yes,76.79,16.92,85.66,70.91,31.94,Yes,No,66.88
+STU0573,Male,23,Electronics,High School,Middle,Yes,93.96,20.09,58.64,88.23,32.52,No,No,69.76
+STU0574,Female,19,Management,Graduate,Low,Yes,69.19,6.48,42.29,65.35,35.81,Yes,No,45.37
+STU0575,Male,17,Management,Post Graduate,Middle,Yes,66.07,18.76,55.59,100.0,38.19,No,Yes,61.54
+STU0576,Male,18,Management,High School,Middle,Yes,80.15,16.11,69.42,81.63,28.1,No,No,64.71
+STU0577,Male,18,Computer Science,High School,High,Yes,60.8,17.68,82.25,100.0,37.47,No,Yes,72.92
+STU0578,Female,21,Mechanical,High School,Middle,Yes,60.27,16.54,74.6,84.35,31.36,No,No,66.01
+STU0579,Female,21,Computer Science,High School,Middle,Yes,80.44,13.77,82.44,84.99,17.16,Yes,No,71.95
+STU0580,Male,22,Electronics,High School,Middle,Yes,82.37,15.13,59.4,88.68,26.39,Yes,No,60.39
+STU0581,Female,20,Computer Science,Graduate,Middle,No,78.12,2.61,58.19,78.92,38.83,No,No,51.51
+STU0582,Female,19,Civil,Diploma,Middle,Yes,74.82,19.84,56.37,73.54,40.04,No,No,75.0
+STU0583,Male,23,Electronics,High School,High,Yes,62.72,,69.77,75.57,37.56,No,No,47.23
+STU0584,Male,20,Electronics,Graduate,High,Yes,66.59,10.42,70.0,100.0,31.22,Yes,No,70.68
+STU0585,Male,21,Computer Science,Graduate,Low,Yes,63.22,21.22,48.35,52.45,23.87,No,No,57.75
+STU0586,Male,19,Computer Science,Post Graduate,Middle,Yes,85.1,10.92,61.15,94.38,29.59,Yes,Yes,75.45
+STU0587,Female,21,Computer Science,Post Graduate,Middle,Yes,85.65,13.01,82.3,70.0,45.21,No,Yes,82.49
+STU0588,Male,19,Mechanical,Post Graduate,Low,Yes,84.88,18.31,91.29,100.0,29.53,Yes,No,77.61
+STU0589,Male,17,Electronics,High School,Low,Yes,94.77,8.68,63.67,88.71,38.06,Yes,No,70.91
+STU0590,Male,23,Electronics,Diploma,Middle,Yes,75.44,19.57,57.79,77.64,34.18,No,No,64.36
+STU0591,Female,23,Electronics,Post Graduate,Low,Yes,100.0,19.62,73.9,58.23,17.78,Yes,No,69.93
+STU0592,Male,18,Mechanical,,Low,Yes,76.75,14.13,72.26,75.84,25.06,Yes,No,61.58
+STU0593,Male,21,Electronics,Post Graduate,Middle,Yes,62.96,11.01,70.05,50.85,36.26,No,No,61.79
+STU0594,Female,19,Electronics,High School,Middle,Yes,70.85,22.77,54.3,73.83,27.77,Yes,No,60.09
+STU0595,Female,22,Mechanical,Graduate,Middle,Yes,89.4,20.05,56.7,60.99,26.38,No,No,64.91
+STU0596,Female,18,Civil,Post Graduate,Middle,Yes,,16.64,85.69,79.3,33.79,No,No,94.1
+STU0597,Male,20,Computer Science,Post Graduate,Low,Yes,79.71,12.35,66.91,90.74,27.99,No,No,70.6
+STU0598,Male,17,Management,Graduate,High,Yes,69.41,9.17,98.0,98.04,32.52,Yes,No,75.02
+STU0599,Female,18,Electronics,High School,Middle,Yes,77.79,14.21,66.3,79.33,32.18,No,No,69.02
+STU0600,Male,19,Computer Science,Post Graduate,Middle,No,70.25,13.44,51.66,100.0,34.31,Yes,No,53.19
+STU0601,Male,20,Mechanical,Graduate,High,Yes,90.22,12.29,58.41,97.97,50.0,No,Yes,72.74
+STU0602,Female,22,Computer Science,Post Graduate,Middle,Yes,77.56,7.54,88.75,69.65,40.76,Yes,Yes,70.7
+STU0603,Female,18,Computer Science,Graduate,High,Yes,90.41,6.4,47.91,97.9,42.88,Yes,No,68.66
+STU0604,Male,23,Computer Science,High School,Middle,Yes,85.13,6.16,71.5,54.94,21.39,Yes,No,60.48
+STU0605,Female,18,Computer Science,Graduate,Low,Yes,76.37,17.12,74.24,67.08,37.1,Yes,No,72.46
+STU0606,Female,20,Mechanical,,Low,Yes,100.0,19.63,60.53,97.5,35.95,No,No,67.76
+STU0607,Male,20,Civil,High School,Middle,Yes,58.67,10.03,67.75,100.0,20.71,No,No,51.69
+STU0608,Male,22,Management,Graduate,Low,Yes,,13.53,78.3,99.64,28.7,Yes,No,71.8
+STU0609,Male,22,Management,Diploma,Middle,Yes,73.82,3.07,57.63,81.87,34.4,No,No,60.61
+STU0610,Female,18,Management,Graduate,Middle,Yes,95.13,12.37,73.27,91.33,20.04,No,No,68.66
+STU0611,Male,20,Computer Science,Graduate,Middle,No,78.74,12.78,78.1,75.92,35.48,No,No,75.15
+STU0612,Female,18,Management,Post Graduate,Middle,Yes,73.06,8.94,56.54,54.53,42.92,Yes,No,67.2
+STU0613,Male,19,Civil,Graduate,Middle,Yes,66.1,10.11,65.31,57.24,37.77,No,No,50.04
+STU0614,Male,22,Civil,Graduate,Middle,Yes,79.32,6.6,97.84,78.93,37.85,Yes,No,71.35
+STU0615,Female,20,Computer Science,Graduate,Middle,Yes,85.49,8.11,52.66,82.41,28.39,No,No,55.88
+STU0616,Female,23,Computer Science,Graduate,Middle,No,91.75,24.77,67.23,76.38,28.98,Yes,No,73.32
+STU0617,Male,17,Computer Science,Post Graduate,Low,Yes,91.61,17.47,53.51,93.26,23.61,No,No,66.6
+STU0618,Male,22,Electronics,Post Graduate,Middle,Yes,82.73,24.38,72.23,87.51,30.0,Yes,No,81.6
+STU0619,Female,21,Computer Science,Graduate,Middle,No,76.33,29.29,90.04,99.99,28.99,No,Yes,78.64
+STU0620,Female,19,Computer Science,Graduate,High,Yes,82.17,18.52,66.48,75.65,30.76,No,Yes,73.95
+STU0621,Female,23,Computer Science,Graduate,High,Yes,92.99,19.29,62.41,91.88,27.25,Yes,No,86.52
+STU0622,Female,20,Electronics,High School,Middle,Yes,89.87,20.94,76.2,67.08,33.86,No,No,79.21
+STU0623,Female,22,Electronics,Post Graduate,Middle,Yes,68.73,8.65,80.33,71.91,19.87,No,No,52.97
+STU0624,Male,21,Mechanical,,Low,Yes,88.03,13.59,64.37,69.88,42.72,No,No,73.39
+STU0625,Female,19,Computer Science,Diploma,Middle,No,82.42,23.74,72.84,77.64,20.11,No,No,72.83
+STU0626,Female,19,Computer Science,Diploma,Middle,Yes,83.38,16.3,75.01,65.3,31.42,No,No,69.67
+STU0627,Female,17,Civil,Graduate,Low,Yes,79.66,14.6,71.01,62.53,22.87,No,No,62.82
+STU0628,Female,21,Management,Diploma,Middle,Yes,85.38,16.9,98.0,100.0,36.54,No,No,89.14
+STU0629,Male,19,Civil,High School,Middle,Yes,76.76,14.88,49.69,,45.16,Yes,No,62.27
+STU0630,Male,17,Mechanical,Graduate,High,No,77.81,15.0,27.36,81.18,33.33,No,Yes,53.05
+STU0631,Male,23,Computer Science,Post Graduate,Middle,Yes,69.75,,69.67,92.67,38.42,Yes,No,70.99
+STU0632,Male,23,Electronics,Diploma,Middle,Yes,96.26,6.43,98.0,81.82,25.21,Yes,No,73.04
+STU0633,Female,21,Mechanical,Graduate,Middle,Yes,94.41,13.24,58.4,68.53,45.3,No,Yes,62.55
+STU0634,Female,21,Computer Science,Diploma,Middle,Yes,66.43,10.39,70.41,69.02,36.51,Yes,No,59.04
+STU0635,Female,21,Civil,Post Graduate,Middle,Yes,76.18,1.0,46.26,67.9,20.55,No,Yes,42.7
+STU0636,Female,17,Civil,Diploma,Low,Yes,92.17,9.93,93.31,88.63,18.88,No,No,76.37
+STU0637,Male,21,Electronics,Graduate,Middle,Yes,74.34,15.22,76.72,61.01,30.6,No,No,66.32
+STU0638,Male,20,Electronics,High School,Low,Yes,73.03,15.06,,88.11,21.14,No,No,61.33
+STU0639,Male,17,Electronics,High School,Middle,Yes,78.69,19.95,55.89,82.09,35.4,Yes,No,62.04
+STU0640,Male,20,Computer Science,Diploma,High,Yes,69.62,15.79,64.68,84.73,39.7,Yes,No,69.5
+STU0641,Male,22,Electronics,Graduate,Low,Yes,98.93,21.52,78.43,79.34,31.58,Yes,No,73.64
+STU0642,Female,19,Computer Science,Graduate,Middle,Yes,65.78,14.35,57.92,84.02,18.81,Yes,No,58.05
+STU0643,Female,18,Management,Graduate,Low,Yes,64.94,10.33,56.4,100.0,38.34,No,Yes,52.63
+STU0644,Female,22,Computer Science,Post Graduate,Middle,Yes,56.71,10.07,86.32,62.62,36.74,No,No,68.8
+STU0645,Male,19,Management,Diploma,Middle,Yes,69.51,,43.0,89.75,32.1,Yes,Yes,51.5
+STU0646,Female,18,Electronics,Graduate,Middle,Yes,66.48,17.97,29.95,71.42,12.34,No,No,44.62
+STU0647,Male,20,Civil,Post Graduate,Middle,Yes,68.49,10.62,62.45,57.82,39.49,No,Yes,56.71
+STU0648,Female,21,Mechanical,Graduate,Low,No,61.83,24.64,82.48,,30.04,Yes,No,79.81
+STU0649,Female,21,Management,High School,Middle,Yes,72.66,12.41,87.15,52.86,17.11,No,No,60.93
+STU0650,Male,18,Management,Graduate,Middle,Yes,58.98,23.09,62.9,82.03,22.8,No,Yes,61.06
+STU0651,Female,20,Computer Science,High School,Middle,Yes,52.62,,79.87,81.15,29.16,Yes,No,76.63
+STU0652,Male,17,Civil,Graduate,Middle,Yes,65.24,18.07,63.49,74.96,38.22,No,No,71.42
+STU0653,Male,22,Electronics,High School,Low,Yes,58.34,13.01,89.32,67.01,31.48,Yes,No,58.47
+STU0654,Female,20,Management,Graduate,Middle,Yes,94.1,22.02,51.05,70.35,36.83,No,No,65.96
+STU0655,Male,19,Electronics,Post Graduate,Low,Yes,87.58,3.81,84.9,87.65,31.58,Yes,No,69.4
+STU0656,Male,22,Computer Science,Graduate,Middle,Yes,80.8,7.82,98.0,83.41,23.25,No,No,64.7
+STU0657,Female,22,Electronics,Post Graduate,Low,Yes,93.31,17.02,70.99,100.0,27.75,No,No,82.63
+STU0658,Male,23,Mechanical,Post Graduate,High,Yes,74.98,10.48,55.2,82.73,26.59,No,Yes,52.68
+STU0659,Female,21,Mechanical,Graduate,Middle,Yes,81.38,17.38,80.4,77.73,18.43,No,No,63.85
+STU0660,Male,19,Civil,Graduate,Middle,Yes,100.0,9.06,66.56,75.71,38.37,No,No,65.77
+STU0661,Female,23,Computer Science,High School,Low,Yes,63.39,,98.0,77.08,25.65,No,Yes,56.36
+STU0662,Female,19,Electronics,Graduate,Middle,No,74.97,4.31,82.1,76.7,35.53,No,Yes,58.52
+STU0663,Female,22,Electronics,Graduate,Middle,Yes,76.64,5.1,86.13,85.51,35.51,Yes,No,75.18
+STU0664,Female,21,Management,Post Graduate,Middle,Yes,99.76,16.73,54.26,100.0,32.77,Yes,No,71.5
+STU0665,Male,21,Computer Science,Graduate,Middle,No,86.24,15.73,64.61,83.02,35.02,Yes,No,64.52
+STU0666,Male,20,Management,Graduate,Middle,Yes,66.36,11.22,69.77,,35.89,No,No,64.84
+STU0667,Male,21,Mechanical,Diploma,Middle,Yes,83.27,13.92,55.45,95.3,32.2,Yes,No,63.58
+STU0668,Male,19,Computer Science,Post Graduate,Low,Yes,74.83,13.22,75.7,64.1,32.01,No,No,67.04
+STU0669,Male,21,Computer Science,Graduate,Middle,Yes,72.57,17.59,77.09,57.22,28.98,Yes,No,69.06
+STU0670,Female,23,Civil,Post Graduate,Middle,Yes,72.3,20.71,49.2,89.89,36.28,No,Yes,67.48
+STU0671,Male,19,Electronics,High School,Middle,Yes,53.63,11.86,66.78,62.59,23.58,No,Yes,42.9
+STU0672,Female,23,Mechanical,Diploma,Middle,Yes,100.0,11.1,78.85,97.61,32.71,No,No,73.03
+STU0673,Female,19,Computer Science,,Low,Yes,86.51,13.37,65.78,79.77,18.64,No,No,59.38
+STU0674,Male,22,Electronics,Graduate,High,No,100.0,2.99,38.7,91.91,24.86,No,No,60.28
+STU0675,Male,20,Electronics,Graduate,High,Yes,66.45,17.97,,94.22,34.03,No,No,75.76
+STU0676,Female,20,Electronics,Diploma,Middle,Yes,74.46,6.87,59.77,100.0,30.99,No,No,56.4
+STU0677,Male,21,Mechanical,Post Graduate,Middle,Yes,57.59,8.01,52.02,93.64,21.68,Yes,No,46.33
+STU0678,Female,21,Electronics,Graduate,Low,No,77.06,13.53,71.24,73.14,26.67,Yes,No,57.72
+STU0679,Male,20,Management,Graduate,Middle,No,73.23,12.46,83.08,86.81,27.05,Yes,No,66.49
+STU0680,Female,18,Mechanical,Graduate,Low,Yes,86.68,14.84,83.25,94.38,38.49,No,No,73.3
+STU0681,Male,22,Electronics,High School,Middle,Yes,81.03,15.73,70.63,82.04,30.92,Yes,No,69.07
+STU0682,Female,20,Computer Science,Diploma,High,Yes,70.17,21.79,81.69,89.85,30.72,No,No,90.86
+STU0683,Female,21,Civil,High School,High,Yes,90.94,26.64,68.66,61.45,31.24,Yes,No,74.55
+STU0684,Male,19,Computer Science,Post Graduate,Low,Yes,71.98,8.32,79.61,81.12,27.63,No,No,58.98
+STU0685,Female,21,Electronics,Post Graduate,Middle,Yes,,17.13,83.25,74.01,28.35,No,No,67.98
+STU0686,Female,18,Electronics,Graduate,High,Yes,73.15,12.17,84.67,79.35,42.19,No,Yes,68.51
+STU0687,Male,20,Management,Graduate,Low,Yes,86.84,8.16,54.22,98.97,42.83,No,Yes,66.83
+STU0688,Female,19,Management,Graduate,High,Yes,84.7,7.89,67.12,92.31,37.66,No,Yes,72.0
+STU0689,Male,22,Electronics,Graduate,Middle,Yes,75.08,13.36,71.57,87.85,22.23,No,No,59.15
+STU0690,Female,17,Electronics,Graduate,Middle,Yes,63.28,18.49,72.58,77.32,40.0,Yes,Yes,64.51
+STU0691,Male,22,Computer Science,High School,Low,Yes,68.2,16.09,66.62,89.82,47.76,No,No,74.75
+STU0692,Male,20,Computer Science,Graduate,Middle,Yes,68.23,,71.38,51.1,27.05,Yes,No,64.7
+STU0693,Female,18,Electronics,Diploma,Low,Yes,84.15,14.55,74.88,94.41,19.61,Yes,No,62.61
+STU0694,Male,17,Computer Science,Graduate,Low,Yes,89.61,1.0,51.29,44.96,30.39,No,Yes,50.34
+STU0695,Male,21,Civil,High School,Middle,Yes,80.11,12.92,73.83,,25.25,No,No,68.25
+STU0696,Male,23,Computer Science,Graduate,High,Yes,81.89,14.9,61.5,,28.3,No,No,75.71
+STU0697,Female,19,Computer Science,Diploma,Low,Yes,75.85,14.73,73.93,66.25,31.61,No,Yes,60.37
+STU0698,Female,20,Computer Science,High School,High,Yes,,10.59,64.4,78.33,16.04,No,No,52.28
+STU0699,Female,18,Civil,Graduate,Middle,Yes,86.42,8.46,69.38,69.06,38.48,Yes,No,59.87
+STU0700,Male,18,Computer Science,Diploma,Middle,Yes,100.0,16.66,,66.22,35.86,Yes,No,74.31
+STU0701,Male,20,Civil,Diploma,Middle,Yes,67.06,10.94,55.32,77.85,37.06,No,No,62.31
+STU0702,Male,17,Civil,Graduate,Middle,No,96.46,20.07,,92.3,27.35,No,No,74.81
+STU0703,Female,21,Electronics,,Low,Yes,90.73,18.27,62.02,,28.76,No,No,76.28
+STU0704,Male,18,Management,Graduate,High,Yes,86.5,9.67,73.31,85.94,28.48,No,No,72.36
+STU0705,Male,22,Management,Graduate,High,Yes,56.99,15.11,84.71,99.37,25.93,No,No,66.54
+STU0706,Female,18,Computer Science,Graduate,Low,Yes,90.49,12.71,49.25,75.52,35.95,No,No,66.05
+STU0707,Male,17,Electronics,High School,Middle,Yes,75.95,10.74,71.97,100.0,24.05,No,No,62.74
+STU0708,Female,21,Civil,Post Graduate,Middle,Yes,77.55,10.95,79.69,94.15,37.78,No,No,82.12
+STU0709,Female,21,Civil,Post Graduate,Middle,Yes,72.04,16.5,66.78,54.07,21.25,Yes,No,63.82
+STU0710,Female,18,Computer Science,Graduate,Middle,No,77.75,6.12,71.61,94.4,39.44,Yes,No,73.06
+STU0711,Female,23,Computer Science,Post Graduate,Middle,Yes,63.26,5.65,70.78,69.68,40.41,Yes,No,62.46
+STU0712,Male,22,Electronics,Post Graduate,Middle,No,80.14,14.34,76.33,92.98,26.5,No,No,74.76
+STU0713,Female,23,Management,Diploma,Low,Yes,54.1,15.74,84.17,85.8,34.02,Yes,No,73.93
+STU0714,Female,22,Electronics,Diploma,Middle,Yes,89.09,11.6,63.89,75.92,25.25,No,No,58.15
+STU0715,Female,20,Mechanical,High School,Middle,No,80.88,5.31,59.14,79.87,33.43,Yes,No,48.25
+STU0716,Male,17,Computer Science,Graduate,Middle,Yes,68.92,15.52,67.99,75.77,37.29,No,No,66.35
+STU0717,Female,21,Computer Science,Graduate,Middle,Yes,85.81,17.71,72.74,70.01,26.04,No,No,73.47
+STU0718,Female,19,Computer Science,Diploma,High,Yes,80.72,20.42,80.08,92.72,31.24,No,Yes,72.11
+STU0719,Male,20,Computer Science,Graduate,High,Yes,76.27,18.0,80.98,81.12,21.38,Yes,Yes,78.94
+STU0720,Female,17,Computer Science,Post Graduate,Middle,No,84.52,13.95,64.34,53.0,26.49,Yes,No,51.97
+STU0721,Male,19,Computer Science,High School,High,Yes,76.56,16.95,,83.61,41.09,Yes,No,60.17
+STU0722,Male,18,Computer Science,Graduate,Middle,No,78.69,14.98,70.01,63.27,38.2,No,No,48.49
+STU0723,Female,17,Civil,Graduate,Middle,Yes,95.39,22.48,76.35,,32.34,No,No,76.28
+STU0724,Female,22,Electronics,High School,High,Yes,57.87,17.13,52.69,81.74,24.63,No,No,53.94
+STU0725,Male,22,Management,,High,Yes,99.07,19.44,66.77,89.71,27.23,Yes,No,81.79
+STU0726,Male,20,Computer Science,Post Graduate,Low,Yes,79.01,21.76,51.03,75.88,32.37,Yes,Yes,63.79
+STU0727,Female,23,Electronics,Diploma,Middle,Yes,78.52,12.68,83.22,79.72,41.7,Yes,No,78.14
+STU0728,Female,23,Computer Science,Graduate,Low,No,61.85,13.04,73.22,69.72,31.56,No,No,66.29
+STU0729,Female,20,Electronics,Diploma,Middle,No,65.97,12.87,47.72,100.0,34.32,Yes,No,58.07
+STU0730,Female,17,Civil,High School,Middle,Yes,91.23,4.27,75.22,75.07,33.48,Yes,Yes,56.61
+STU0731,Female,19,Computer Science,Post Graduate,High,Yes,82.46,16.39,97.54,,38.47,Yes,No,81.03
+STU0732,Male,23,Computer Science,Graduate,Middle,Yes,75.49,20.99,64.28,77.18,24.75,No,No,67.09
+STU0733,Female,18,Computer Science,Graduate,Middle,Yes,91.42,8.15,39.17,78.18,38.81,Yes,No,63.36
+STU0734,Female,22,Electronics,Diploma,Middle,Yes,69.14,6.18,79.72,91.25,23.6,Yes,No,61.15
+STU0735,Female,17,Mechanical,,Low,Yes,99.25,18.09,53.71,76.63,38.45,No,No,71.31
+STU0736,Female,21,Mechanical,Graduate,Middle,Yes,92.76,11.59,44.06,,20.81,No,No,49.09
+STU0737,Male,19,Civil,Graduate,Middle,No,100.0,25.81,64.32,69.13,30.54,No,No,70.92
+STU0738,Male,18,Computer Science,High School,High,Yes,75.47,14.49,64.55,77.87,41.75,No,No,73.49
+STU0739,Female,19,Computer Science,Graduate,Middle,Yes,79.68,15.1,77.56,99.63,24.18,No,No,79.04
+STU0740,Female,20,Management,Graduate,Middle,Yes,82.03,20.2,60.45,74.07,28.26,Yes,No,64.03
+STU0741,Male,23,Management,Graduate,High,Yes,87.02,7.25,61.62,70.47,26.44,No,Yes,55.59
+STU0742,Female,17,Computer Science,High School,High,Yes,73.65,9.37,69.72,69.23,40.14,Yes,No,72.73
+STU0743,Female,23,Computer Science,Diploma,Low,Yes,96.81,20.63,63.16,75.4,39.71,Yes,No,79.01
+STU0744,Female,18,Computer Science,Diploma,Low,Yes,53.84,8.79,75.32,51.18,33.9,No,No,44.98
+STU0745,Female,19,Management,Diploma,Low,Yes,48.77,18.45,75.13,61.13,36.55,Yes,No,62.86
+STU0746,Female,18,Computer Science,Diploma,Middle,Yes,55.52,23.17,53.2,55.38,34.08,No,No,63.33
+STU0747,Male,19,Computer Science,High School,Low,No,76.08,5.01,71.51,67.15,34.79,No,No,58.08
+STU0748,Male,23,Computer Science,Graduate,Middle,Yes,69.96,15.81,59.3,79.72,32.7,No,No,62.38
+STU0749,Female,18,Computer Science,Diploma,Middle,Yes,66.83,18.18,90.06,71.85,33.24,No,No,78.99
+STU0750,Female,21,Computer Science,Post Graduate,Middle,No,67.28,16.05,88.86,91.28,38.57,No,No,80.62
+STU0751,Female,21,Management,Diploma,Middle,Yes,73.15,12.81,73.56,88.93,30.05,No,No,74.45
+STU0752,Female,20,Management,Diploma,Middle,Yes,84.6,9.66,52.52,97.42,33.29,Yes,No,62.5
+STU0753,Female,18,Computer Science,High School,Middle,Yes,79.7,15.7,43.32,99.14,44.5,Yes,No,64.21
+STU0754,Female,20,Electronics,Graduate,Low,Yes,82.22,2.0,36.32,83.86,33.85,No,No,47.14
+STU0755,Male,21,Computer Science,Graduate,Middle,Yes,50.57,17.95,98.0,78.89,24.82,No,No,83.88
+STU0756,Male,19,Management,High School,High,Yes,82.89,3.89,60.75,100.0,22.14,Yes,Yes,54.48
+STU0757,Female,20,Computer Science,Graduate,Middle,Yes,70.91,2.56,81.45,100.0,34.02,Yes,No,76.72
+STU0758,Male,17,Electronics,High School,High,Yes,80.45,16.96,68.99,82.99,26.79,Yes,No,73.09
+STU0759,Male,19,Civil,Post Graduate,Middle,Yes,68.07,2.54,97.14,80.5,33.69,No,Yes,59.58
+STU0760,Male,23,Management,Post Graduate,Middle,Yes,83.76,10.46,54.02,85.52,31.54,Yes,No,66.07
+STU0761,Female,23,Computer Science,Graduate,Middle,Yes,75.56,14.26,94.97,89.99,38.37,No,No,88.68
+STU0762,Female,23,Computer Science,Graduate,High,Yes,64.95,9.51,89.5,100.0,27.72,Yes,No,65.28
+STU0763,Male,21,Computer Science,Post Graduate,Middle,Yes,,11.35,57.67,81.48,33.16,No,No,53.27
+STU0764,Male,21,Electronics,Diploma,Middle,Yes,99.0,14.93,41.23,100.0,49.06,No,Yes,66.71
+STU0765,Male,19,Electronics,Graduate,High,Yes,91.49,22.47,51.7,68.22,32.59,No,No,67.88
+STU0766,Male,23,Computer Science,Diploma,Middle,Yes,63.72,16.58,66.59,100.0,41.33,No,No,74.44
+STU0767,Male,20,Computer Science,Graduate,Low,Yes,77.03,15.59,33.99,84.27,35.4,Yes,No,68.67
+STU0768,Male,19,Management,Graduate,Low,Yes,96.09,14.15,82.15,99.83,28.66,No,Yes,69.7
+STU0769,Female,18,Management,Graduate,Middle,No,81.32,12.92,98.0,95.0,26.12,No,No,71.19
+STU0770,Male,20,Civil,Post Graduate,High,Yes,82.94,11.25,81.26,71.78,32.13,No,No,71.66
+STU0771,Male,19,Electronics,Graduate,Middle,Yes,72.12,10.86,56.18,82.97,37.37,Yes,Yes,64.89
+STU0772,Female,21,Computer Science,Diploma,Low,No,65.77,14.54,57.46,88.22,34.6,No,No,54.68
+STU0773,Female,18,Electronics,Diploma,Middle,Yes,75.94,8.33,59.64,87.62,28.86,No,No,69.0
+STU0774,Female,23,Electronics,Diploma,Low,Yes,67.65,13.54,66.4,59.44,42.9,No,No,61.49
+STU0775,Female,18,Electronics,Graduate,Middle,Yes,79.32,6.0,82.85,78.73,37.44,Yes,No,64.51
+STU0776,Female,20,Computer Science,Diploma,Middle,Yes,79.1,17.66,74.61,80.77,25.8,Yes,Yes,67.28
+STU0777,Female,19,Electronics,Post Graduate,High,No,71.33,16.53,73.63,66.9,34.78,No,Yes,75.48
+STU0778,Female,23,Civil,Post Graduate,Middle,Yes,75.41,11.19,58.5,79.59,27.61,Yes,No,61.21
+STU0779,Male,23,Computer Science,Graduate,High,Yes,64.87,7.98,70.98,77.34,29.95,No,No,65.02
+STU0780,Male,18,Electronics,High School,Middle,Yes,57.28,12.99,,94.61,37.28,Yes,Yes,59.03
+STU0781,Male,23,Management,Graduate,Middle,Yes,80.38,6.55,39.4,79.12,45.97,No,No,65.5
+STU0782,Female,22,Civil,Graduate,High,,89.07,15.6,46.51,100.0,29.29,Yes,Yes,72.57
+STU0783,Male,20,Electronics,Post Graduate,Middle,No,89.73,22.05,93.1,66.08,23.82,Yes,No,77.43
+STU0784,Male,18,Management,Graduate,High,Yes,72.94,12.57,57.37,60.79,24.48,No,No,59.0
+STU0785,Male,23,Management,High School,High,No,82.4,19.12,84.64,98.84,28.41,Yes,No,81.65
+STU0786,Male,23,Electronics,,Low,Yes,84.99,10.73,75.14,73.49,36.57,No,Yes,62.22
+STU0787,Female,21,Mechanical,High School,Middle,Yes,93.57,12.57,47.64,97.5,27.8,No,No,61.6
+STU0788,Female,22,Electronics,High School,High,Yes,59.6,19.28,82.54,95.64,35.45,Yes,No,77.57
+STU0789,Male,22,Computer Science,Graduate,Low,Yes,46.97,2.69,58.47,77.45,37.01,No,No,53.67
+STU0790,Male,19,Civil,Graduate,Middle,Yes,100.0,8.74,65.55,79.01,21.1,Yes,No,71.27
+STU0791,Male,22,Computer Science,High School,Low,Yes,72.64,19.15,66.84,100.0,27.69,Yes,No,71.52
+STU0792,Female,19,Electronics,Post Graduate,Middle,Yes,83.71,3.4,67.21,68.18,36.32,Yes,No,66.61
+STU0793,Female,17,Electronics,Graduate,High,Yes,54.57,15.61,61.28,78.5,45.35,No,No,66.38
+STU0794,Female,22,Management,Graduate,Low,Yes,,17.29,98.0,72.01,36.92,Yes,No,80.99
+STU0795,Male,18,Management,Diploma,Middle,Yes,72.35,,87.01,91.39,32.96,No,Yes,76.23
+STU0796,Male,19,Electronics,Graduate,Low,Yes,82.5,8.36,63.78,93.89,25.3,Yes,Yes,59.04
+STU0797,Female,18,Electronics,Diploma,Middle,No,60.87,1.0,66.63,80.36,43.06,Yes,No,59.86
+STU0798,Male,17,Civil,Diploma,Middle,Yes,51.86,25.46,88.46,84.88,18.19,No,No,80.02
+STU0799,Male,20,Computer Science,Post Graduate,Middle,No,72.24,,72.22,72.2,31.28,Yes,No,56.75
+STU0800,Female,22,Computer Science,Post Graduate,Middle,Yes,89.87,22.5,52.15,86.56,23.12,No,Yes,64.98
+STU0801,Female,22,Computer Science,Graduate,Middle,Yes,98.78,15.11,62.34,60.19,25.06,Yes,No,60.99
+STU0802,Female,20,Computer Science,Graduate,Middle,Yes,89.85,10.05,71.53,93.78,30.18,Yes,No,69.36
+STU0803,Male,18,Computer Science,Graduate,Low,Yes,83.25,6.74,,86.33,32.46,Yes,Yes,41.43
+STU0804,Female,18,Computer Science,Graduate,Middle,,75.49,19.98,90.9,79.65,14.34,No,Yes,77.84
+STU0805,Male,17,Mechanical,Diploma,Low,Yes,68.63,1.9,84.62,65.46,39.69,No,No,73.11
+STU0806,Male,17,Civil,High School,Low,No,100.0,16.88,62.96,70.94,33.9,No,Yes,56.87
+STU0807,Female,20,Mechanical,High School,Low,Yes,100.0,8.31,87.06,59.92,19.3,No,Yes,55.9
+STU0808,Male,20,Civil,Diploma,Middle,Yes,86.98,23.35,49.65,84.54,23.24,No,No,61.08
+STU0809,Male,20,Electronics,Graduate,Low,No,58.52,18.46,58.92,84.09,27.53,Yes,No,57.0
+STU0810,Female,22,Computer Science,Graduate,Low,Yes,66.64,11.77,83.74,98.79,29.32,No,Yes,66.81
+STU0811,Male,17,Computer Science,High School,Middle,Yes,86.08,20.59,77.01,92.1,26.39,Yes,No,83.14
+STU0812,Female,18,Computer Science,Post Graduate,Low,Yes,76.33,19.34,98.0,59.51,33.64,No,No,79.84
+STU0813,Female,20,Electronics,Diploma,High,Yes,87.32,10.55,80.18,70.55,28.27,No,No,65.49
+STU0814,Male,17,Civil,Graduate,Middle,Yes,62.23,18.7,64.38,71.83,44.99,Yes,Yes,70.73
+STU0815,Female,22,Computer Science,Post Graduate,Middle,Yes,82.41,14.47,59.34,69.84,35.48,No,No,67.61
+STU0816,Female,20,Civil,Diploma,Middle,No,82.14,22.46,65.89,88.4,35.56,Yes,No,79.98
+STU0817,Male,19,Management,Graduate,High,Yes,83.55,17.4,62.77,,28.66,Yes,No,69.05
+STU0818,Female,23,Mechanical,Graduate,Low,Yes,82.87,10.98,62.06,99.51,39.87,No,No,61.73
+STU0819,Male,22,Mechanical,Graduate,Middle,Yes,88.83,19.06,53.02,89.63,28.61,No,No,57.8
+STU0820,Female,22,Computer Science,Diploma,Middle,,82.9,9.01,77.83,80.71,18.44,No,No,68.57
+STU0821,Female,22,Civil,Graduate,High,Yes,86.32,17.05,86.86,82.18,36.86,No,Yes,71.99
+STU0822,Male,18,Computer Science,Graduate,Middle,Yes,56.84,,59.86,94.28,34.46,No,No,64.87
+STU0823,Male,23,Management,High School,Low,No,80.26,10.01,74.33,70.34,34.22,No,No,57.58
+STU0824,Female,23,Mechanical,Diploma,Low,Yes,75.57,,55.0,80.46,29.32,Yes,Yes,57.53
+STU0825,Male,21,Computer Science,Post Graduate,Middle,Yes,80.2,12.82,46.95,79.31,35.36,Yes,Yes,69.15
+STU0826,Male,20,Mechanical,Graduate,Low,Yes,67.0,18.0,78.89,100.0,21.76,No,No,68.73
+STU0827,Female,18,Electronics,Graduate,Middle,No,68.41,18.44,78.93,80.85,39.26,Yes,Yes,60.62
+STU0828,Female,22,Computer Science,Graduate,Low,Yes,72.34,11.91,64.93,83.55,28.02,No,No,62.34
+STU0829,Male,20,Computer Science,High School,Low,Yes,71.0,18.37,67.17,100.0,34.83,Yes,No,64.46
+STU0830,Male,23,Management,Diploma,Low,Yes,92.03,10.87,76.28,67.97,29.02,Yes,No,61.35
+STU0831,Male,18,Mechanical,Diploma,Middle,Yes,69.67,13.75,69.06,88.32,36.48,Yes,No,72.08
+STU0832,Male,22,Computer Science,Post Graduate,High,Yes,79.04,14.49,54.15,62.27,22.96,Yes,No,65.35
+STU0833,Female,23,Computer Science,High School,Middle,Yes,72.75,17.9,87.11,60.57,41.86,No,No,78.85
+STU0834,Male,21,Computer Science,Graduate,Middle,Yes,75.6,12.88,53.66,86.78,38.85,Yes,Yes,69.11
+STU0835,Male,21,Mechanical,Graduate,Low,No,93.44,5.85,71.61,89.47,21.81,No,No,65.04
+STU0836,Female,19,Management,Diploma,Middle,Yes,68.53,11.64,71.39,72.04,43.03,No,No,64.19
+STU0837,Male,18,Computer Science,High School,Low,Yes,95.05,13.17,68.78,29.63,27.1,Yes,Yes,48.48
+STU0838,Female,18,Management,Graduate,High,Yes,81.93,12.01,62.63,59.6,33.0,Yes,Yes,60.35
+STU0839,Male,22,Electronics,Graduate,Middle,Yes,46.27,,47.54,89.18,20.52,No,Yes,46.23
+STU0840,Female,20,Electronics,Diploma,Middle,Yes,69.69,14.77,62.68,80.99,32.0,Yes,No,59.58
+STU0841,Male,20,Electronics,Graduate,High,Yes,88.26,22.91,52.73,86.71,44.3,No,Yes,79.8
+STU0842,Male,22,Mechanical,Diploma,Middle,Yes,72.93,,70.98,100.0,29.9,Yes,No,67.1
+STU0843,Female,19,Computer Science,Diploma,Low,Yes,,9.62,76.51,73.01,26.66,No,No,65.51
+STU0844,Female,17,Mechanical,Graduate,Low,No,81.21,13.62,68.38,44.87,33.4,No,Yes,53.44
+STU0845,Male,21,Electronics,,Middle,Yes,77.04,15.13,50.92,96.07,23.62,Yes,No,66.09
+STU0846,Male,20,Civil,Graduate,Middle,Yes,81.16,21.56,68.06,96.38,18.37,Yes,No,63.76
+STU0847,Male,22,Electronics,Graduate,Middle,No,75.72,14.04,68.13,67.24,36.71,Yes,Yes,60.18
+STU0848,Female,21,Electronics,Graduate,Middle,Yes,64.3,12.06,77.07,65.11,34.71,No,No,62.08
+STU0849,Male,20,Computer Science,Graduate,High,Yes,68.63,8.91,48.66,85.48,23.17,Yes,No,52.59
+STU0850,Male,23,Civil,Post Graduate,Middle,Yes,81.22,17.11,53.38,75.79,33.69,Yes,No,68.54
